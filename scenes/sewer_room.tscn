@@ -1,0 +1,1202 @@
+[gd_scene format=3 uid="uid://b845me0hb3q8o"]
+
+[ext_resource type="PackedScene" uid="uid://j5hsdmt5ed1k" path="res://objs/sewer_room.obj" id="1_vue6v"]
+[ext_resource type="PackedScene" uid="uid://t18u00poo7su" path="res://rigs/blu/stream_rig_2.glb" id="2_4er7u"]
+[ext_resource type="Script" uid="uid://mp5l3pwgtlnm" path="res://scenes/sewer_room.gd" id="2_dgo1p"]
+[ext_resource type="PackedScene" uid="uid://c50usnu50xxbt" path="res://prefabs/vert_chat_box.tscn" id="2_lvam8"]
+[ext_resource type="Script" uid="uid://cf0j3doqjbjg1" path="res://classes/monitor.gd" id="3_83bxq"]
+[ext_resource type="Texture2D" uid="uid://bppd06rq20g2v" path="res://textures/vignette.png" id="3_vue6v"]
+[ext_resource type="Material" uid="uid://doiv1kwun8tp2" path="res://materials/blu_overlay_outline.tres" id="5_p4ga2"]
+[ext_resource type="PackedScene" uid="uid://7uhpa0s3tcjw" path="res://prefabs/mae.tscn" id="6_dhn8p"]
+[ext_resource type="Script" uid="uid://d0cmeqf4dldhj" path="res://classes/mae_transforms.gd" id="7_ps64c"]
+[ext_resource type="Material" uid="uid://dha5babulhacl" path="res://materials/mae_overlay_outline.tres" id="8_vivak"]
+[ext_resource type="Shader" uid="uid://btug8tewwc2nf" path="res://shaders/background_line.gdshader" id="10_1jucg"]
+[ext_resource type="Script" uid="uid://cg1crmgho3ekr" path="res://classes/hori_chat_box.gd" id="10_ywiu8"]
+[ext_resource type="Texture2D" uid="uid://dvehbcf6dbjjg" path="res://sprites/squiggly.png" id="11_lvam8"]
+[ext_resource type="PackedScene" uid="uid://qx5vwj0wuxg5" path="res://prefabs/hori_chat_bubble.tscn" id="11_ywiu8"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_83bxq"]
+shading_mode = 0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gjhuc"]
+shading_mode = 0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dgo1p"]
+transparency = 2
+alpha_scissor_threshold = 0.5
+alpha_antialiasing_mode = 0
+cull_mode = 2
+shading_mode = 0
+diffuse_mode = 3
+specular_mode = 2
+disable_ambient_light = true
+disable_fog = true
+disable_specular_occlusion = true
+vertex_color_is_srgb = true
+texture_filter = 5
+disable_receive_shadows = true
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_lvam8"]
+viewport_path = NodePath("SubViewport")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ryes4"]
+resource_local_to_scene = true
+transparency = 2
+alpha_scissor_threshold = 0.5
+alpha_antialiasing_mode = 0
+cull_mode = 2
+diffuse_mode = 3
+specular_mode = 1
+albedo_texture = SubResource("ViewportTexture_lvam8")
+metallic = 0.68
+roughness = 0.29
+
+[sub_resource type="QuadMesh" id="QuadMesh_jdbhj"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_ryes4")
+
+[sub_resource type="Environment" id="Environment_dgo1p"]
+ambient_light_source = 1
+reflected_light_source = 1
+tonemap_mode = 2
+tonemap_exposure = 0.95
+fog_enabled = true
+fog_mode = 1
+fog_light_color = Color(0.0745098, 0.039810866, 0.026077166, 1)
+fog_light_energy = 1.2
+fog_density = 1.0
+fog_depth_begin = 3.5
+fog_depth_end = 8.1
+volumetric_fog_density = 0.0
+
+[sub_resource type="Gradient" id="Gradient_4er7u"]
+interpolation_color_space = 1
+offsets = PackedFloat32Array(0, 0.09813942, 0.99348825)
+colors = PackedColorArray(0.061764717, 0.018682627, 0.017294593, 1, 0.09411765, 0.05882353, 0.043137256, 1, 0, 0, 0, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_83bxq"]
+gradient = SubResource("Gradient_4er7u")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_cjtjp"]
+shader = ExtResource("10_1jucg")
+shader_parameter/speed = 0.7
+shader_parameter/alpha = 0.675
+
+[sub_resource type="Animation" id="Animation_dgo1p"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CamRig:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 2.386, 2.195)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("CamRig/Cam:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("CamRig:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(-0.42760566, -2.5446901, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_letjy"]
+resource_name = "room_laptop_in"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CamRig:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(5.135, 0.97, 1.765)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("CamRig/Cam:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.033333335, 0.06666667, 0.1, 0.13333334, 0.16666667, 0.2, 0.23333333, 0.26666668, 0.3, 0.33333334, 0.36666667, 0.4, 0.43333334, 0.46666667, 0.5, 0.53333336, 0.56666666, 0.6, 0.6333333, 0.6666667, 0.7, 0.73333335, 0.76666665, 0.8, 0.8333333, 0.8666667, 0.9, 0.93333334, 0.96666664, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(-0.51, 0, 0), Vector3(-0.40468204, 0, 0), Vector3(-0.32109115, 0, 0), Vector3(-0.25474498, 0, 0), Vector3(-0.202086, 0, 0), Vector3(-0.16029057, 0, 0), Vector3(-0.12711748, 0, 0), Vector3(-0.100788, 0, 0), Vector3(-0.07989028, 0, 0), Vector3(-0.06330374, 0, 0), Vector3(-0.05013901, 0, 0), Vector3(-0.039690137, 0, 0), Vector3(-0.031396866, 0, 0), Vector3(-0.024814487, 0, 0), Vector3(-0.01959008, 0, 0), Vector3(-0.015443444, 0, 0), Vector3(-0.011030008, 0, 0), Vector3(-0.007421392, 0, 0), Vector3(-0.0045434283, 0, 0), Vector3(-0.0023219408, 0, 0), Vector3(-0.0006827591, 0, 0), Vector3(0.00044828467, 0, 0), Vector3(0.0011453684, 0, 0), Vector3(0.00148266, 0, 0), Vector3(0.0015343316, 0, 0), Vector3(0.0013745576, 0, 0), Vector3(0.0010775086, 0, 0), Vector3(0.0007173568, 0, 0), Vector3(0.0003682729, 0, 0), Vector3(0.00010443106, 0, 0), Vector3(0, 0, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("CamRig:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(-0.26005405, -2.8832839, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_qflxc"]
+resource_name = "room_laptop_out"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CamRig:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(5.135, 0.97, 1.765)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("CamRig/Cam:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.033333335, 0.06666667, 0.1, 0.13333334, 0.16666667, 0.2, 0.23333333, 0.26666668, 0.3, 0.33333334, 0.36666667, 0.4, 0.43333334, 0.46666667, 0.5, 0.53333336, 0.56666666, 0.6, 0.6333333, 0.6666667, 0.7, 0.73333335, 0.76666665, 0.8, 0.8333333, 0.8666667, 0.9, 0.93333334, 0.96666664, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(-0.10531794, 0, 0), Vector3(-0.18890885, 0, 0), Vector3(-0.255255, 0, 0), Vector3(-0.307914, 0, 0), Vector3(-0.34970942, 0, 0), Vector3(-0.3828825, 0, 0), Vector3(-0.409212, 0, 0), Vector3(-0.4301097, 0, 0), Vector3(-0.44669625, 0, 0), Vector3(-0.45986098, 0, 0), Vector3(-0.47030985, 0, 0), Vector3(-0.47860312, 0, 0), Vector3(-0.4851855, 0, 0), Vector3(-0.4904099, 0, 0), Vector3(-0.49455655, 0, 0), Vector3(-0.49784774, 0, 0), Vector3(-0.50045997, 0, 0), Vector3(-0.50253326, 0, 0), Vector3(-0.5041789, 0, 0), Vector3(-0.505485, 0, 0), Vector3(-0.50652164, 0, 0), Vector3(-0.5073444, 0, 0), Vector3(-0.50799745, 0, 0), Vector3(-0.50851583, 0, 0), Vector3(-0.5089272, 0, 0), Vector3(-0.50925374, 0, 0), Vector3(-0.5095129, 0, 0), Vector3(-0.5097186, 0, 0), Vector3(-0.50988185, 0, 0), Vector3(-0.51, 0, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("CamRig:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(-0.26005405, -2.8832839, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_4iu6i"]
+resource_name = "room_sitting_in"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CamRig:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(5.825, 1.9, 1.235)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("CamRig/Cam:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.033333335, 0.06666667, 0.1, 0.13333334, 0.16666667, 0.2, 0.23333333, 0.26666668, 0.3, 0.33333334, 0.36666667, 0.4, 0.43333334, 0.46666667, 0.5, 0.53333336, 0.56666666, 0.6, 0.6333333, 0.6666667, 0.7, 0.73333335, 0.76666665, 0.8, 0.8333333, 0.8666667, 0.9, 0.93333334, 0.96666664, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0.94, 0, 0), Vector3(0.74588454, 0, 0), Vector3(0.59181505, 0, 0), Vector3(0.46953, 0, 0), Vector3(0.3724723, 0, 0), Vector3(0.2954375, 0, 0), Vector3(0.23429501, 0, 0), Vector3(0.18576616, 0, 0), Vector3(0.14724874, 0, 0), Vector3(0.11667752, 0, 0), Vector3(0.09241307, 0, 0), Vector3(0.07315439, 0, 0), Vector3(0.05786872, 0, 0), Vector3(0.04573649, 0, 0), Vector3(0.036107183, 0, 0), Vector3(0.028464377, 0, 0), Vector3(0.02032981, 0, 0), Vector3(0.013678639, 0, 0), Vector3(0.008374158, 0, 0), Vector3(0.0042796545, 0, 0), Vector3(0.0012584198, 0, 0), Vector3(-0.0008262489, 0, 0), Vector3(-0.0021110699, 0, 0), Vector3(-0.0027327444, 0, 0), Vector3(-0.0028279833, 0, 0), Vector3(-0.0025334992, 0, 0), Vector3(-0.001985997, 0, 0), Vector3(-0.0013221875, 0, 0), Vector3(-0.00067877583, 0, 0), Vector3(-0.00019248016, 0, 0), Vector3(0, 0, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("CamRig:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(-0.26005405, -2.8832839, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_5fb5l"]
+resource_name = "room_sitting_out"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CamRig:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(5.825, 1.9, 1.235)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("CamRig/Cam:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.033333335, 0.06666667, 0.1, 0.13333334, 0.16666667, 0.2, 0.23333333, 0.26666668, 0.3, 0.33333334, 0.36666667, 0.4, 0.43333334, 0.46666667, 0.5, 0.53333336, 0.56666666, 0.6, 0.6333333, 0.6666667, 0.7, 0.73333335, 0.76666665, 0.8, 0.8333333, 0.8666667, 0.9, 0.93333334, 0.96666664, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(0.19411543, 0, 0), Vector3(0.34818494, 0, 0), Vector3(0.47047, 0, 0), Vector3(0.5675277, 0, 0), Vector3(0.6445625, 0, 0), Vector3(0.705705, 0, 0), Vector3(0.75423384, 0, 0), Vector3(0.79275125, 0, 0), Vector3(0.8233225, 0, 0), Vector3(0.8475869, 0, 0), Vector3(0.8668456, 0, 0), Vector3(0.8821313, 0, 0), Vector3(0.8942635, 0, 0), Vector3(0.9038928, 0, 0), Vector3(0.9115356, 0, 0), Vector3(0.9176017, 0, 0), Vector3(0.9224164, 0, 0), Vector3(0.9262378, 0, 0), Vector3(0.92927086, 0, 0), Vector3(0.93167824, 0, 0), Vector3(0.9335889, 0, 0), Vector3(0.93510544, 0, 0), Vector3(0.9363091, 0, 0), Vector3(0.93726444, 0, 0), Vector3(0.9380227, 0, 0), Vector3(0.93862456, 0, 0), Vector3(0.9391022, 0, 0), Vector3(0.9394813, 0, 0), Vector3(0.93978226, 0, 0), Vector3(0.94, 0, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("CamRig:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(-0.26005405, -2.8832839, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_yt1j1"]
+resource_name = "room_standing_in"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CamRig:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(5.88, 2.54, -1.16)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("CamRig/Cam:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.033333335, 0.06666667, 0.1, 0.13333334, 0.16666667, 0.2, 0.23333333, 0.26666668, 0.3, 0.33333334, 0.36666667, 0.4, 0.43333334, 0.46666667, 0.5, 0.53333336, 0.56666666, 0.6, 0.6333333, 0.6666667, 0.7, 0.73333335, 0.76666665, 0.8, 0.8333333, 0.8666667, 0.9, 0.93333334, 0.96666664, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0.94, 0.26, -0.97), Vector3(0.74588454, 0.20630848, -0.76968944), Vector3(0.59181505, 0.16369352, -0.61070275), Vector3(0.46953, 0.12986998, -0.48451498), Vector3(0.3724723, 0.103024244, -0.38435972), Vector3(0.2954375, 0.08171676, -0.30486637), Vector3(0.23429501, 0.064805, -0.24177247), Vector3(0.18576616, 0.051382124, -0.19169486), Vector3(0.14724874, 0.040728375, -0.15194821), Vector3(0.11667752, 0.032272503, -0.12040126), Vector3(0.09241307, 0.025561064, -0.095362425), Vector3(0.07315439, 0.020234197, -0.075489104), Vector3(0.05786872, 0.016006246, -0.05971563), Vector3(0.04573649, 0.01265052, -0.04719621), Vector3(0.036107183, 0.009987086, -0.03725958), Vector3(0.028464377, 0.007873118, -0.029372811), Vector3(0.02032981, 0.005623134, -0.020978633), Vector3(0.013678639, 0.0037834495, -0.01411519), Vector3(0.008374158, 0.0023162547, -0.008641418), Vector3(0.0042796545, 0.0011837329, -0.0044162385), Vector3(0.0012584198, 0.00034807296, -0.0012985803), Vector3(-0.0008262489, -0.00022853632, 0.00085261837), Vector3(-0.0021110699, -0.00058391225, 0.0021784455), Vector3(-0.0027327444, -0.0007558651, 0.002819959), Vector3(-0.0028279833, -0.0007822076, 0.002918236), Vector3(-0.0025334992, -0.0007007541, 0.0026143566), Vector3(-0.001985997, -0.00054931734, 0.002049379), Vector3(-0.0013221875, -0.00036571082, 0.0013643857), Vector3(-0.00067877583, -0.00018774625, 0.0007004384), Vector3(-0.00019248016, -5.3239055e-05, 0.00019862317), Vector3(0, 0, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("CamRig:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(-0.31241393, -3.3632495, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_sgrwu"]
+resource_name = "room_standing_out"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CamRig:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(5.88, 2.54, -1.16)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("CamRig/Cam:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.033333335, 0.06666667, 0.1, 0.13333334, 0.16666667, 0.2, 0.23333333, 0.26666668, 0.3, 0.33333334, 0.36666667, 0.4, 0.43333334, 0.46666667, 0.5, 0.53333336, 0.56666666, 0.6, 0.6333333, 0.6666667, 0.7, 0.73333335, 0.76666665, 0.8, 0.8333333, 0.8666667, 0.9, 0.93333334, 0.96666664, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(0.19411543, 0.0536915, -0.2003106), Vector3(0.34818494, 0.09630647, -0.35929725), Vector3(0.47047, 0.13013001, -0.48548505), Vector3(0.5675277, 0.15697575, -0.5856403), Vector3(0.6445625, 0.17828323, -0.66513366), Vector3(0.705705, 0.19519499, -0.72822756), Vector3(0.75423384, 0.20861787, -0.7783052), Vector3(0.79275125, 0.21927162, -0.8180518), Vector3(0.8233225, 0.22772749, -0.84959877), Vector3(0.8475869, 0.23443893, -0.8746376), Vector3(0.8668456, 0.2397658, -0.8945109), Vector3(0.8821313, 0.24399374, -0.9102844), Vector3(0.8942635, 0.24734947, -0.9228038), Vector3(0.9038928, 0.2500129, -0.93274045), Vector3(0.9115356, 0.25212687, -0.9406272), Vector3(0.9176017, 0.2538047, -0.9468869), Vector3(0.9224164, 0.25513643, -0.95185524), Vector3(0.9262378, 0.25619343, -0.9557986), Vector3(0.92927086, 0.25703236, -0.95892847), Vector3(0.93167824, 0.2576982, -0.96141267), Vector3(0.9335889, 0.2582267, -0.96338433), Vector3(0.93510544, 0.25864616, -0.96494925), Vector3(0.9363091, 0.25897908, -0.9661913), Vector3(0.93726444, 0.25924337, -0.9671772), Vector3(0.9380227, 0.2594531, -0.96795964), Vector3(0.93862456, 0.25961956, -0.96858066), Vector3(0.9391022, 0.25975168, -0.9690736), Vector3(0.9394813, 0.25985652, -0.96946484), Vector3(0.93978226, 0.25993976, -0.9697754), Vector3(0.94, 0.26, -0.97)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("CamRig:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(-0.31241393, -3.3632495, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_83bxq"]
+resource_name = "sewer_sitting_in"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CamRig:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(-0.519, 2.159, 2.195)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("CamRig/Cam:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.033333335, 0.06666667, 0.1, 0.13333334, 0.16666667, 0.2, 0.23333333, 0.26666668, 0.3, 0.33333334, 0.36666667, 0.4, 0.43333334, 0.46666667, 0.5, 0.53333336, 0.56666666, 0.6, 0.6333333, 0.6666667, 0.7, 0.73333335, 0.76666665, 0.8, 0.8333333, 0.8666667, 0.9, 0.93333334, 0.96666664, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(-0.795, 0, 0), Vector3(-0.6308279, 0, 0), Vector3(-0.5005244, 0, 0), Vector3(-0.39710248, 0, 0), Vector3(-0.31501645, 0, 0), Vector3(-0.2498647, 0, 0), Vector3(-0.19815373, 0, 0), Vector3(-0.15711075, 0, 0), Vector3(-0.124534845, 0, 0), Vector3(-0.098679364, 0, 0), Vector3(-0.07815784, 0, 0), Vector3(-0.06186992, 0, 0), Vector3(-0.04894215, 0, 0), Vector3(-0.038681388, 0, 0), Vector3(-0.030537486, 0, 0), Vector3(-0.0240736, 0, 0), Vector3(-0.017193833, 0, 0), Vector3(-0.0115686385, 0, 0), Vector3(-0.007082401, 0, 0), Vector3(-0.0036194958, 0, 0), Vector3(-0.0010643005, 0, 0), Vector3(0.00069879554, 0, 0), Vector3(0.0017854273, 0, 0), Vector3(0.0023112055, 0, 0), Vector3(0.0023917519, 0, 0), Vector3(0.0021426938, 0, 0), Vector3(0.0016796459, 0, 0), Vector3(0.0011182334, 0, 0), Vector3(0.00057407096, 0, 0), Vector3(0.0001627896, 0, 0), Vector3(0, 0, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("CamRig:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(-0.25830874, -2.5097835, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_gjhuc"]
+resource_name = "sewer_sitting_out"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CamRig/Cam:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.033333335, 0.06666667, 0.1, 0.13333334, 0.16666667, 0.2, 0.23333333, 0.26666668, 0.3, 0.33333334, 0.36666667, 0.4, 0.43333334, 0.46666667, 0.5, 0.53333336, 0.56666666, 0.6, 0.6333333, 0.6666667, 0.7, 0.73333335, 0.76666665, 0.8, 0.8333333, 0.8666667, 0.9, 0.93333334, 0.96666664, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(-0.1641721, 0, 0), Vector3(-0.2944756, 0, 0), Vector3(-0.39789754, 0, 0), Vector3(-0.47998357, 0, 0), Vector3(-0.5451353, 0, 0), Vector3(-0.5968463, 0, 0), Vector3(-0.63788927, 0, 0), Vector3(-0.6704652, 0, 0), Vector3(-0.69632065, 0, 0), Vector3(-0.7168422, 0, 0), Vector3(-0.7331301, 0, 0), Vector3(-0.74605787, 0, 0), Vector3(-0.7563186, 0, 0), Vector3(-0.76446253, 0, 0), Vector3(-0.7709264, 0, 0), Vector3(-0.77605677, 0, 0), Vector3(-0.7801288, 0, 0), Vector3(-0.7833607, 0, 0), Vector3(-0.78592587, 0, 0), Vector3(-0.7879619, 0, 0), Vector3(-0.78957784, 0, 0), Vector3(-0.7908605, 0, 0), Vector3(-0.79187846, 0, 0), Vector3(-0.79268646, 0, 0), Vector3(-0.79332775, 0, 0), Vector3(-0.7938368, 0, 0), Vector3(-0.7942407, 0, 0), Vector3(-0.7945614, 0, 0), Vector3(-0.7948159, 0, 0), Vector3(-0.795, 0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("CamRig:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(-0.519, 2.159, 2.195)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("CamRig:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(-0.25830874, -2.5097835, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_gnw8a"]
+resource_name = "sewer_standing_in"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CamRig:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(-0.23, 1.318, -1.74)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("CamRig/Cam:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.033333335, 0.06666667, 0.1, 0.13333334, 0.16666667, 0.2, 0.23333333, 0.26666668, 0.3, 0.33333334, 0.36666667, 0.4, 0.43333334, 0.46666667, 0.5, 0.53333336, 0.56666666, 0.6, 0.6333333, 0.6666667, 0.7, 0.73333335, 0.76666665, 0.8, 0.8333333, 0.8666667, 0.9, 0.93333334, 0.96666664, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(1.27, 0, 0), Vector3(1.0077376, 0, 0), Vector3(0.79957986, 0, 0), Vector3(0.63436496, 0, 0), Vector3(0.5032338, 0, 0), Vector3(0.39915496, 0, 0), Vector3(0.3165475, 0, 0), Vector3(0.25098193, 0, 0), Vector3(0.19894242, 0, 0), Vector3(0.15763879, 0, 0), Vector3(0.124855995, 0, 0), Vector3(0.0988363, 0, 0), Vector3(0.078184366, 0, 0), Vector3(0.06179297, 0, 0), Vector3(0.048783183, 0, 0), Vector3(0.038457155, 0, 0), Vector3(0.027466848, 0, 0), Vector3(0.018480698, 0, 0), Vector3(0.011314012, 0, 0), Vector3(0.005782079, 0, 0), Vector3(0.0017002039, 0, 0), Vector3(-0.001116313, 0, 0), Vector3(-0.0028521866, 0, 0), Vector3(-0.0036921091, 0, 0), Vector3(-0.0038207807, 0, 0), Vector3(-0.003422916, 0, 0), Vector3(-0.0026832037, 0, 0), Vector3(-0.0017863587, 0, 0), Vector3(-0.0009170696, 0, 0), Vector3(-0.00026005134, 0, 0), Vector3(0, 0, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("CamRig:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0.045378562, -1.4049901, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_fa2u8"]
+resource_name = "sewer_standing_out"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CamRig/Cam:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.033333335, 0.06666667, 0.1, 0.13333334, 0.16666667, 0.2, 0.23333333, 0.26666668, 0.3, 0.33333334, 0.36666667, 0.4, 0.43333334, 0.46666667, 0.5, 0.53333336, 0.56666666, 0.6, 0.6333333, 0.6666667, 0.7, 0.73333335, 0.76666665, 0.8, 0.8333333, 0.8666667, 0.9, 0.93333334, 0.96666664, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(0.26226234, 0, 0), Vector3(0.4704201, 0, 0), Vector3(0.635635, 0, 0), Vector3(0.7667662, 0, 0), Vector3(0.870845, 0, 0), Vector3(0.95345247, 0, 0), Vector3(1.019018, 0, 0), Vector3(1.0710576, 0, 0), Vector3(1.1123612, 0, 0), Vector3(1.145144, 0, 0), Vector3(1.1711637, 0, 0), Vector3(1.1918156, 0, 0), Vector3(1.208207, 0, 0), Vector3(1.2212168, 0, 0), Vector3(1.2315428, 0, 0), Vector3(1.2397385, 0, 0), Vector3(1.2462434, 0, 0), Vector3(1.2514064, 0, 0), Vector3(1.2555043, 0, 0), Vector3(1.2587568, 0, 0), Vector3(1.2613381, 0, 0), Vector3(1.2633871, 0, 0), Vector3(1.2650133, 0, 0), Vector3(1.2663041, 0, 0), Vector3(1.2673285, 0, 0), Vector3(1.2681416, 0, 0), Vector3(1.268787, 0, 0), Vector3(1.2692993, 0, 0), Vector3(1.2697058, 0, 0), Vector3(1.27, 0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("CamRig:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(-0.23, 1.318, -1.74)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("CamRig:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0.045378562, -1.4049901, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_n8tyn"]
+resource_name = "sewer_topview_in"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CamRig:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(-1.885, 3.601, -0.61)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("CamRig/Cam:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.033333335, 0.06666667, 0.1, 0.13333334, 0.16666667, 0.2, 0.23333333, 0.26666668, 0.3, 0.33333334, 0.36666667, 0.4, 0.43333334, 0.46666667, 0.5, 0.53333336, 0.56666666, 0.6, 0.6333333, 0.6666667, 0.7, 0.73333335, 0.76666665, 0.8, 0.8333333, 0.8666667, 0.9, 0.93333334, 0.96666664, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0, 0, -1.85), Vector3(0, 0, -1.4679643), Vector3(0, 0, -1.1647425), Vector3(0, 0, -0.92407495), Vector3(0, 0, -0.73305714), Vector3(0, 0, -0.5814462), Vector3(0, 0, -0.4611125), Vector3(0, 0, -0.36560357), Vector3(0, 0, -0.28979814), Vector3(0, 0, -0.2296313), Vector3(0, 0, -0.18187678), Vector3(0, 0, -0.14397407), Vector3(0, 0, -0.11389053), Vector3(0, 0, -0.090013385), Vector3(0, 0, -0.07106209), Vector3(0, 0, -0.05602026), Vector3(0, 0, -0.040010758), Vector3(0, 0, -0.026920699), Vector3(0, 0, -0.016481042), Vector3(0, 0, -0.008422714), Vector3(0, 0, -0.0024766736), Vector3(0, 0, 0.0016261265), Vector3(0, 0, 0.0041547604), Vector3(0, 0, 0.0053782687), Vector3(0, 0, 0.0055657066), Vector3(0, 0, 0.004986137), Vector3(0, 0, 0.0039086044), Vector3(0, 0, 0.0026021749), Vector3(0, 0, 0.0013358891), Vector3(0, 0, 0.00037881732), Vector3(0, 0, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("CamRig:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(-0.36651915, -1.9093902, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_bqub2"]
+resource_name = "sewer_topview_out"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("CamRig:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(-1.885, 3.601, -0.61)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("CamRig/Cam:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.033333335, 0.06666667, 0.1, 0.13333334, 0.16666667, 0.2, 0.23333333, 0.26666668, 0.3, 0.33333334, 0.36666667, 0.4, 0.43333334, 0.46666667, 0.5, 0.53333336, 0.56666666, 0.6, 0.6333333, 0.6666667, 0.7, 0.73333335, 0.76666665, 0.8, 0.8333333, 0.8666667, 0.9, 0.93333334, 0.96666664, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(0, 0, -0.3820357), Vector3(0, 0, -0.6852576), Vector3(0, 0, -0.9259251), Vector3(0, 0, -1.1169429), Vector3(0, 0, -1.2685539), Vector3(0, 0, -1.3888875), Vector3(0, 0, -1.4843965), Vector3(0, 0, -1.5602019), Vector3(0, 0, -1.6203687), Vector3(0, 0, -1.6681232), Vector3(0, 0, -1.706026), Vector3(0, 0, -1.7361095), Vector3(0, 0, -1.7599866), Vector3(0, 0, -1.7789379), Vector3(0, 0, -1.7939798), Vector3(0, 0, -1.8059183), Vector3(0, 0, -1.815394), Vector3(0, 0, -1.8229148), Vector3(0, 0, -1.8288841), Vector3(0, 0, -1.8336221), Vector3(0, 0, -1.8373824), Vector3(0, 0, -1.8403671), Vector3(0, 0, -1.842736), Vector3(0, 0, -1.8446163), Vector3(0, 0, -1.8461086), Vector3(0, 0, -1.847293), Vector3(0, 0, -1.8482331), Vector3(0, 0, -1.8489792), Vector3(0, 0, -1.8495715), Vector3(0, 0, -1.85)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("CamRig:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(-0.36651915, -1.9093902, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_gjhuc"]
+_data = {
+&"RESET": SubResource("Animation_dgo1p"),
+&"room_laptop_in": SubResource("Animation_letjy"),
+&"room_laptop_out": SubResource("Animation_qflxc"),
+&"room_sitting_in": SubResource("Animation_4iu6i"),
+&"room_sitting_out": SubResource("Animation_5fb5l"),
+&"room_standing_in": SubResource("Animation_yt1j1"),
+&"room_standing_out": SubResource("Animation_sgrwu"),
+&"sewer_sitting_in": SubResource("Animation_83bxq"),
+&"sewer_sitting_out": SubResource("Animation_gjhuc"),
+&"sewer_standing_in": SubResource("Animation_gnw8a"),
+&"sewer_standing_out": SubResource("Animation_fa2u8"),
+&"sewer_topview_in": SubResource("Animation_n8tyn"),
+&"sewer_topview_out": SubResource("Animation_bqub2")
+}
+
+[sub_resource type="Animation" id="Animation_glvt2"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("VIGNETTE:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("VIGNETTE:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("ColorRect:size")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1152, 340)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("ColorRect2:size")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1152, 340)]
+}
+
+[sub_resource type="Animation" id="Animation_1qfbu"]
+resource_name = "in"
+length = 1.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("VIGNETTE:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.033333335, 0.06666667, 0.1, 0.13333334, 0.16666667, 0.2, 0.23333333, 0.26666668, 0.3, 0.33333334, 0.36666667, 0.4, 0.43333334, 0.46666667, 0.5, 0.53333336, 0.56666666, 0.6, 0.6333333, 0.6666667, 0.7, 0.73333335, 0.76666665, 0.8, 0.8333333, 0.8666667, 0.9, 0.93333334, 0.96666664, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1.143, 1.143), Vector2(1.1134697, 1.1134697), Vector2(1.0900314, 1.0900314), Vector2(1.0714285, 1.0714285), Vector2(1.0566633, 1.0566633), Vector2(1.0449442, 1.0449442), Vector2(1.0356427, 1.0356427), Vector2(1.0282602, 1.0282602), Vector2(1.0224006, 1.0224006), Vector2(1.0177499, 1.0177499), Vector2(1.0140586, 1.0140586), Vector2(1.0111288, 1.0111288), Vector2(1.0088035, 1.0088035), Vector2(1.0069578, 1.0069578), Vector2(1.0054929, 1.0054929), Vector2(1.0043302, 1.0043302), Vector2(1.0034074, 1.0034074), Vector2(1.0026749, 1.0026749), Vector2(1.0020936, 1.0020936), Vector2(1.0016322, 1.0016322), Vector2(1.001266, 1.001266), Vector2(1.0009754, 1.0009754), Vector2(1.0007446, 1.0007446), Vector2(1.0005615, 1.0005615), Vector2(1.0004162, 1.0004162), Vector2(1.0003008, 1.0003008), Vector2(1.0002092, 1.0002092), Vector2(1.0001366, 1.0001366), Vector2(1.0000789, 1.0000789), Vector2(1.0000331, 1.0000331), Vector2(1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("VIGNETTE:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("ColorRect:size")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.033333335, 0.06666667, 0.1, 0.13333334, 0.16666667, 0.2, 0.23333333, 0.26666668, 0.3, 0.33333334, 0.36666667, 0.4, 0.43333334, 0.46666667, 0.5, 0.53333336, 0.56666666, 0.6, 0.6333333, 0.6666667, 0.7, 0.73333335, 0.76666665, 0.8, 0.8333333, 0.8666667, 0.9, 0.93333334, 0.96666664, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1152, 340), Vector2(1152, 269.78802), Vector2(1152, 214.06076), Vector2(1152, 169.82999), Vector2(1152, 134.72401), Vector2(1152, 106.86038), Vector2(1152, 84.744995), Vector2(1152, 67.19202), Vector2(1152, 53.260193), Vector2(1152, 42.202515), Vector2(1152, 33.425995), Vector2(1152, 26.460083), Vector2(1152, 20.931244), Vector2(1152, 16.543), Vector2(1152, 13.060059), Vector2(1152, 10.295624), Vector2(1152, 8.101501), Vector2(1152, 6.360016), Vector2(1152, 4.9778137), Vector2(1152, 3.8807678), Vector2(1152, 3.0100098), Vector2(1152, 2.3189087), Vector2(1152, 1.7703857), Vector2(1152, 1.335022), Vector2(1152, 0.9894409), Vector2(1152, 0.71517944), Vector2(1152, 0.49749756), Vector2(1152, 0.32473755), Vector2(1152, 0.18759155), Vector2(1152, 0.07876587), Vector2(1152, 0)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("ColorRect2:size")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.033333335, 0.06666667, 0.1, 0.13333334, 0.16666667, 0.2, 0.23333333, 0.26666668, 0.3, 0.33333334, 0.36666667, 0.4, 0.43333334, 0.46666667, 0.5, 0.53333336, 0.56666666, 0.6, 0.6333333, 0.6666667, 0.7, 0.73333335, 0.76666665, 0.8, 0.8333333, 0.8666667, 0.9, 0.93333334, 0.96666664, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1152, 340), Vector2(1152, 269.78802), Vector2(1152, 214.06076), Vector2(1152, 169.82999), Vector2(1152, 134.72401), Vector2(1152, 106.86038), Vector2(1152, 84.744995), Vector2(1152, 67.19202), Vector2(1152, 53.260193), Vector2(1152, 42.202515), Vector2(1152, 33.425995), Vector2(1152, 26.460083), Vector2(1152, 20.931244), Vector2(1152, 16.543), Vector2(1152, 13.060059), Vector2(1152, 10.295624), Vector2(1152, 8.101501), Vector2(1152, 6.360016), Vector2(1152, 4.9778137), Vector2(1152, 3.8807678), Vector2(1152, 3.0100098), Vector2(1152, 2.3189087), Vector2(1152, 1.7703857), Vector2(1152, 1.335022), Vector2(1152, 0.9894409), Vector2(1152, 0.71517944), Vector2(1152, 0.49749756), Vector2(1152, 0.32473755), Vector2(1152, 0.18759155), Vector2(1152, 0.07876587), Vector2(1152, 0)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Chat:scale")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0.5, 0.53333336, 0.5666667, 0.6, 0.6333334, 0.6666667, 0.70000005, 0.73333335, 0.7666667, 0.8000001, 0.8333334, 0.8666667, 0.90000004, 0.9333334, 0.9666667, 1, 1.0333334, 1.0666667, 1.1, 1.1333333, 1.1666667, 1.2, 1.2333333, 1.2666667, 1.3000001, 1.3333334, 1.3666667, 1.4, 1.4333334, 1.4666667, 1.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1.143, 1.143), Vector2(1.1134697, 1.1134697), Vector2(1.0900314, 1.0900314), Vector2(1.0714285, 1.0714285), Vector2(1.0566633, 1.0566633), Vector2(1.0449442, 1.0449442), Vector2(1.0356427, 1.0356427), Vector2(1.0282602, 1.0282602), Vector2(1.0224006, 1.0224006), Vector2(1.0177499, 1.0177499), Vector2(1.0140586, 1.0140586), Vector2(1.0111288, 1.0111288), Vector2(1.0088035, 1.0088035), Vector2(1.0069578, 1.0069578), Vector2(1.0054929, 1.0054929), Vector2(1.0043302, 1.0043302), Vector2(1.0034074, 1.0034074), Vector2(1.0026749, 1.0026749), Vector2(1.0020936, 1.0020936), Vector2(1.0016322, 1.0016322), Vector2(1.001266, 1.001266), Vector2(1.0009754, 1.0009754), Vector2(1.0007446, 1.0007446), Vector2(1.0005615, 1.0005615), Vector2(1.0004162, 1.0004162), Vector2(1.0003008, 1.0003008), Vector2(1.0002092, 1.0002092), Vector2(1.0001366, 1.0001366), Vector2(1.0000789, 1.0000789), Vector2(1.0000331, 1.0000331), Vector2(1, 1)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Chat:modulate")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0.5, 1.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_5vrqa"]
+resource_name = "out"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("VIGNETTE:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.033333335, 0.06666667, 0.1, 0.13333334, 0.16666667, 0.2, 0.23333333, 0.26666668, 0.3, 0.33333334, 0.36666667, 0.4, 0.43333334, 0.46666667, 0.5, 0.53333336, 0.56666666, 0.6, 0.6333333, 0.6666667, 0.7, 0.73333335, 0.76666665, 0.8, 0.8333333, 0.8666667, 0.9, 0.93333334, 0.96666664, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1.0295303, 1.0295303), Vector2(1.0529686, 1.0529686), Vector2(1.0715715, 1.0715715), Vector2(1.0863366, 1.0863366), Vector2(1.0980558, 1.0980558), Vector2(1.1073573, 1.1073573), Vector2(1.1147399, 1.1147399), Vector2(1.1205994, 1.1205994), Vector2(1.1252501, 1.1252501), Vector2(1.1289414, 1.1289414), Vector2(1.1318712, 1.1318712), Vector2(1.1341965, 1.1341965), Vector2(1.1360422, 1.1360422), Vector2(1.1375071, 1.1375071), Vector2(1.1386697, 1.1386697), Vector2(1.1395926, 1.1395926), Vector2(1.1403251, 1.1403251), Vector2(1.1409063, 1.1409063), Vector2(1.1413678, 1.1413678), Vector2(1.141734, 1.141734), Vector2(1.1420248, 1.1420248), Vector2(1.1422554, 1.1422554), Vector2(1.1424385, 1.1424385), Vector2(1.1425838, 1.1425838), Vector2(1.1426992, 1.1426992), Vector2(1.1427908, 1.1427908), Vector2(1.1428634, 1.1428634), Vector2(1.1429211, 1.1429211), Vector2(1.1429669, 1.1429669), Vector2(1.143, 1.143)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("VIGNETTE:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("ColorRect:size")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.033333335, 0.06666667, 0.1, 0.13333334, 0.16666667, 0.2, 0.23333333, 0.26666668, 0.3, 0.33333334, 0.36666667, 0.4, 0.43333334, 0.46666667, 0.5, 0.53333336, 0.56666666, 0.6, 0.6333333, 0.6666667, 0.7, 0.73333335, 0.76666665, 0.8, 0.8333333, 0.8666667, 0.9, 0.93333334, 0.96666664, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1152, 0), Vector2(1152, 70.21196), Vector2(1152, 125.93924), Vector2(1152, 170.17001), Vector2(1152, 205.27599), Vector2(1152, 233.13962), Vector2(1152, 255.255), Vector2(1152, 272.80798), Vector2(1152, 286.7398), Vector2(1152, 297.7975), Vector2(1152, 306.574), Vector2(1152, 313.53992), Vector2(1152, 319.06876), Vector2(1152, 323.457), Vector2(1152, 326.93994), Vector2(1152, 329.70438), Vector2(1152, 331.8985), Vector2(1152, 333.63998), Vector2(1152, 335.0222), Vector2(1152, 336.11923), Vector2(1152, 336.99), Vector2(1152, 337.6811), Vector2(1152, 338.2296), Vector2(1152, 338.66498), Vector2(1152, 339.01056), Vector2(1152, 339.28482), Vector2(1152, 339.5025), Vector2(1152, 339.67526), Vector2(1152, 339.8124), Vector2(1152, 339.92123), Vector2(1152, 340)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("ColorRect2:size")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.033333335, 0.06666667, 0.1, 0.13333334, 0.16666667, 0.2, 0.23333333, 0.26666668, 0.3, 0.33333334, 0.36666667, 0.4, 0.43333334, 0.46666667, 0.5, 0.53333336, 0.56666666, 0.6, 0.6333333, 0.6666667, 0.7, 0.73333335, 0.76666665, 0.8, 0.8333333, 0.8666667, 0.9, 0.93333334, 0.96666664, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1152, 0), Vector2(1152, 70.21196), Vector2(1152, 125.93924), Vector2(1152, 170.17001), Vector2(1152, 205.27599), Vector2(1152, 233.13962), Vector2(1152, 255.255), Vector2(1152, 272.80798), Vector2(1152, 286.7398), Vector2(1152, 297.7975), Vector2(1152, 306.574), Vector2(1152, 313.53992), Vector2(1152, 319.06876), Vector2(1152, 323.457), Vector2(1152, 326.93994), Vector2(1152, 329.70438), Vector2(1152, 331.8985), Vector2(1152, 333.63998), Vector2(1152, 335.0222), Vector2(1152, 336.11923), Vector2(1152, 336.99), Vector2(1152, 337.6811), Vector2(1152, 338.2296), Vector2(1152, 338.66498), Vector2(1152, 339.01056), Vector2(1152, 339.28482), Vector2(1152, 339.5025), Vector2(1152, 339.67526), Vector2(1152, 339.8124), Vector2(1152, 339.92123), Vector2(1152, 340)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Chat:scale")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.033333335, 0.06666667, 0.1, 0.13333334, 0.16666667, 0.2, 0.23333333, 0.26666668, 0.3, 0.33333334, 0.36666667, 0.4, 0.43333334, 0.46666667, 0.5, 0.53333336, 0.56666666, 0.6, 0.6333333, 0.6666667, 0.7, 0.73333335, 0.76666665, 0.8, 0.8333333, 0.8666667, 0.9, 0.93333334, 0.96666664, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1.0295303, 1.0295303), Vector2(1.0529686, 1.0529686), Vector2(1.0715715, 1.0715715), Vector2(1.0863366, 1.0863366), Vector2(1.0980558, 1.0980558), Vector2(1.1073573, 1.1073573), Vector2(1.1147399, 1.1147399), Vector2(1.1205994, 1.1205994), Vector2(1.1252501, 1.1252501), Vector2(1.1289414, 1.1289414), Vector2(1.1318712, 1.1318712), Vector2(1.1341965, 1.1341965), Vector2(1.1360422, 1.1360422), Vector2(1.1375071, 1.1375071), Vector2(1.1386697, 1.1386697), Vector2(1.1395926, 1.1395926), Vector2(1.1403251, 1.1403251), Vector2(1.1409063, 1.1409063), Vector2(1.1413678, 1.1413678), Vector2(1.141734, 1.141734), Vector2(1.1420248, 1.1420248), Vector2(1.1422554, 1.1422554), Vector2(1.1424385, 1.1424385), Vector2(1.1425838, 1.1425838), Vector2(1.1426992, 1.1426992), Vector2(1.1427908, 1.1427908), Vector2(1.1428634, 1.1428634), Vector2(1.1429211, 1.1429211), Vector2(1.1429669, 1.1429669), Vector2(1.143, 1.143)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Chat:modulate")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_gnw8a"]
+_data = {
+&"RESET": SubResource("Animation_glvt2"),
+&"in": SubResource("Animation_1qfbu"),
+&"out": SubResource("Animation_5vrqa")
+}
+
+[node name="SewerRoom" type="Control" unique_id=1333996944]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("2_dgo1p")
+
+[node name="SubViewport" type="SubViewport" parent="." unique_id=1106959228]
+transparent_bg = true
+canvas_item_default_texture_filter = 0
+size = Vector2i(900, 900)
+render_target_update_mode = 4
+
+[node name="VertChatBox" parent="SubViewport" unique_id=2033873912 instance=ExtResource("2_lvam8")]
+offset_left = 24.0
+offset_top = 55.9
+offset_right = 24.0
+offset_bottom = -844.0996
+
+[node name="sewer_room" parent="." unique_id=1476779264 instance=ExtResource("1_vue6v")]
+
+[node name="laptop" parent="sewer_room" index="5" unique_id=756499806]
+surface_material_override/1 = SubResource("StandardMaterial3D_83bxq")
+script = ExtResource("3_83bxq")
+target_window_title = "Omni Music — Zen Browser"
+id = "laptop"
+active_scenes = Array[String](["room_laptop"])
+
+[node name="room_tv" parent="sewer_room" index="6" unique_id=537990605]
+surface_material_override/1 = SubResource("StandardMaterial3D_gjhuc")
+script = ExtResource("3_83bxq")
+target_window_title = "Zen Browser"
+id = "room"
+active_scenes = Array[String](["room_standing", "room_sitting"])
+
+[node name="Plane_015" parent="sewer_room" index="27" unique_id=1167519072]
+sorting_offset = -2.245
+transparency = 0.39
+
+[node name="Plane_017" parent="sewer_room" index="29" unique_id=1770632693]
+sorting_offset = -2.245
+transparency = 0.39
+
+[node name="Plane_018" parent="sewer_room" index="30" unique_id=1599728344]
+sorting_offset = -2.245
+transparency = 0.39
+
+[node name="Plane_019" parent="sewer_room" index="31" unique_id=1030246260]
+sorting_offset = -2.245
+transparency = 0.39
+
+[node name="Plane_020" parent="sewer_room" index="32" unique_id=1732045684]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0033872128, 0, 0.0018304586)
+sorting_offset = -1.385
+
+[node name="sewer_tv" parent="sewer_room" index="33" unique_id=677294590]
+surface_material_override/1 = SubResource("StandardMaterial3D_dgo1p")
+script = ExtResource("3_83bxq")
+target_window_title = "VOICE_CHAT_STREAMS_POPOUT"
+id = "sewer"
+active_scenes = Array[String](["sewer_sitting", "sewer_standing", "sewer_topview"])
+
+[node name="Plane_021" parent="sewer_room" index="34" unique_id=1565493862]
+sorting_offset = 2.34
+
+[node name="poster" parent="sewer_room" index="48" unique_id=1699774582]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.054, 0.049, 0.613)
+
+[node name="poster_001" parent="sewer_room" index="51" unique_id=1608728663]
+transform = Transform3D(0.9602937, 0.2789911, 0, -0.2789911, 0.9602937, 0, 0, 0, 1, -0.69, 0.201, 0)
+
+[node name="SewerPosterChat" type="MeshInstance3D" parent="." unique_id=616915045]
+transform = Transform3D(-0.120926104, 0.1599985, -0.87736946, 0.015458923, 0.8856411, 0.15937625, 0.89170504, 0.006343957, -0.121745035, 1.451, 1.075, -1.793)
+mesh = SubResource("QuadMesh_jdbhj")
+
+[node name="SewerPosterChat2" type="MeshInstance3D" parent="." unique_id=742715641]
+transform = Transform3D(-0.9335359, 0.0044641793, 0.02910173, 0.0055603567, 0.93332, 0.035196688, -0.028912328, 0.035352454, -0.9328828, 6.503197, 2.0878975, 2.3722985)
+mesh = SubResource("QuadMesh_jdbhj")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=1086680452]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.197566, 0)
+light_color = Color(0.95392156, 0.7979312, 0.72140765, 1)
+light_energy = 4.98
+light_specular = 0.0
+light_cull_mask = 4293918721
+omni_range = 9.852
+omni_attenuation = 1.419
+
+[node name="OmniLight3D2" type="OmniLight3D" parent="." unique_id=771939336]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.198, -3)
+light_color = Color(0.95392156, 0.7979312, 0.72140765, 1)
+light_energy = 4.98
+light_specular = 0.0
+light_cull_mask = 4293918721
+omni_range = 9.852
+omni_attenuation = 1.419
+
+[node name="OmniLight3D3" type="OmniLight3D" parent="." unique_id=68843706]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.198, 3)
+light_color = Color(0.95392156, 0.7979312, 0.72140765, 1)
+light_energy = 4.98
+light_specular = 0.0
+light_cull_mask = 4293918721
+omni_range = 9.852
+omni_attenuation = 1.419
+
+[node name="OmniLight3D4" type="OmniLight3D" parent="." unique_id=454230434]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.71369, 2.688449, 0.4416206)
+light_color = Color(0.95392156, 0.7979312, 0.72140765, 1)
+light_energy = 4.98
+light_specular = 0.0
+light_cull_mask = 4293918721
+omni_range = 9.852
+omni_attenuation = 1.419
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=2083423785]
+environment = SubResource("Environment_dgo1p")
+
+[node name="BLU" type="Node3D" parent="." unique_id=1303069284]
+transform = Transform3D(-0.12194762, 0, -0.17096426, 0, 0.21, 0, 0.17096426, 0, -0.12194762, 1.095, 0.637, 2.988)
+visible = false
+
+[node name="BluBotTransit" parent="BLU" unique_id=55313035 instance=ExtResource("2_4er7u")]
+
+[node name="BluAntenner" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 358416944) index="0" unique_id=605940016]
+material_overlay = ExtResource("5_p4ga2")
+
+[node name="BluArms" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 358416944) index="1" unique_id=1528423550]
+material_overlay = ExtResource("5_p4ga2")
+
+[node name="BluBoots" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 358416944) index="2" unique_id=1870678642]
+material_overlay = ExtResource("5_p4ga2")
+
+[node name="BluBotAntennae" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 358416944) index="3" unique_id=579111631]
+visible = false
+material_overlay = ExtResource("5_p4ga2")
+
+[node name="BluBotHead" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 358416944) index="4" unique_id=472410165]
+visible = false
+material_overlay = ExtResource("5_p4ga2")
+
+[node name="BluBotHeadSlash" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 358416944) index="5" unique_id=2142072484]
+visible = false
+material_overlay = ExtResource("5_p4ga2")
+
+[node name="BluBotThrusters" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 358416944) index="6" unique_id=851070902]
+visible = false
+material_overlay = ExtResource("5_p4ga2")
+
+[node name="BluFinger_Middle_L" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 358416944) index="7" unique_id=1067628196]
+material_overlay = ExtResource("5_p4ga2")
+
+[node name="BluFinger_Middle_R" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 358416944) index="8" unique_id=1955125922]
+material_overlay = ExtResource("5_p4ga2")
+
+[node name="BluFinger_Pinkie_L" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 358416944) index="9" unique_id=1232177988]
+material_overlay = ExtResource("5_p4ga2")
+
+[node name="BluFinger_Pinkie_R" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 358416944) index="10" unique_id=783573806]
+material_overlay = ExtResource("5_p4ga2")
+
+[node name="BluFinger_Thumb_L" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 358416944) index="11" unique_id=1382789173]
+material_overlay = ExtResource("5_p4ga2")
+
+[node name="BluFinger_Thumb_R" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 358416944) index="12" unique_id=593138310]
+material_overlay = ExtResource("5_p4ga2")
+
+[node name="BluGlasses" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 358416944) index="13" unique_id=1615527766]
+material_overlay = ExtResource("5_p4ga2")
+
+[node name="BluHat" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 358416944) index="14" unique_id=768998268]
+material_overlay = ExtResource("5_p4ga2")
+
+[node name="BluHead" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 358416944) index="15" unique_id=999301625]
+material_overlay = ExtResource("5_p4ga2")
+
+[node name="BluHeadphones" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 358416944) index="16" unique_id=1620804109]
+material_overlay = ExtResource("5_p4ga2")
+
+[node name="BluJacket" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 358416944) index="17" unique_id=1075948602]
+material_overlay = ExtResource("5_p4ga2")
+
+[node name="BluJacketStrings" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 358416944) index="18" unique_id=587913904]
+material_overlay = ExtResource("5_p4ga2")
+
+[node name="BluLegs" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 358416944) index="19" unique_id=1241969001]
+material_overlay = ExtResource("5_p4ga2")
+
+[node name="BluMiscCord1" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 358416944) index="20" unique_id=1473557342]
+material_overlay = ExtResource("5_p4ga2")
+
+[node name="BluMiscCord2" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 358416944) index="21" unique_id=1390534660]
+material_overlay = ExtResource("5_p4ga2")
+
+[node name="BluNeck" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 358416944) index="22" unique_id=1402927325]
+material_overlay = ExtResource("5_p4ga2")
+
+[node name="BluTorso" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 358416944) index="23" unique_id=152579904]
+material_overlay = ExtResource("5_p4ga2")
+
+[node name="IK_FOOT_L_TARGET" parent="BLU/BluBotTransit" index="2" unique_id=1023449635]
+transform = Transform3D(-0.9958161, 0.09137993, 3.9943435e-09, 0, -4.371139e-08, 1, 0.09137993, 0.9958161, 4.3528505e-08, 0.68574, 0.4569982, 0.3606955)
+
+[node name="Decal" type="Decal" parent="." unique_id=1024879385]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.011611192, 2.353792, 4.6096835)
+layers = 2
+size = Vector3(1.9053955, 6.2404785, 5.251953)
+texture_albedo = SubResource("GradientTexture2D_83bxq")
+texture_orm = SubResource("GradientTexture2D_83bxq")
+texture_emission = SubResource("GradientTexture2D_83bxq")
+upper_fade = 1e-05
+lower_fade = 1e-05
+cull_mask = 1
+
+[node name="Decal2" type="Decal" parent="." unique_id=681204168]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -0.012, 2.354, -4.61)
+layers = 2
+size = Vector3(1.9053955, 6.2404785, 5.251953)
+texture_albedo = SubResource("GradientTexture2D_83bxq")
+texture_orm = SubResource("GradientTexture2D_83bxq")
+texture_emission = SubResource("GradientTexture2D_83bxq")
+emission_energy = 0.03
+upper_fade = 9.335166e-05
+lower_fade = 1e-05
+cull_mask = 1
+
+[node name="CamRig" type="Node3D" parent="." unique_id=1017786400]
+transform = Transform3D(-0.8270805, 0.23309214, -0.5114741, 0, 0.9099613, 0.41469324, 0.5620832, 0.34298474, -0.75261134, 0, 2.386, 2.195)
+
+[node name="Cam" type="Camera3D" parent="CamRig" unique_id=237403334]
+current = true
+fov = 52.5
+
+[node name="Chat" type="Control" parent="." unique_id=1531624939 groups=["screenspace_chat"]]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(1.143, 1.143)
+pivot_offset_ratio = Vector2(0.5, 0.5)
+
+[node name="TextureRect" type="TextureRect" parent="Chat" unique_id=1573807315]
+material = SubResource("ShaderMaterial_cjtjp")
+layout_mode = 0
+offset_left = 458.0
+offset_top = 605.0001
+offset_right = 2126.8962
+offset_bottom = 721.0001
+rotation = -0.32635948
+pivot_offset_ratio = Vector2(1, 0)
+texture = ExtResource("11_lvam8")
+stretch_mode = 1
+
+[node name="HoriChatBox" type="Control" parent="Chat" unique_id=81942411]
+modulate = Color(1, 1, 1, 0.8392157)
+layout_mode = 1
+anchors_preset = 9
+anchor_bottom = 1.0
+offset_left = 1512.31
+offset_top = 825.11
+offset_right = 1512.31
+offset_bottom = 785.11
+grow_vertical = 2
+rotation = -0.08726646
+scale = Vector2(0.896, 0.896)
+script = ExtResource("10_ywiu8")
+CHAT_BUBBLE_PREFAB = ExtResource("11_ywiu8")
+CHAT_BUBBLE_LIMIT = 5
+
+[node name="PaperChatBubble" parent="Chat/HoriChatBox" unique_id=1221184729 instance=ExtResource("11_ywiu8")]
+layout_mode = 1
+offset_right = 414.0
+offset_bottom = 266.0
+
+[node name="PaperChatBubble2" parent="Chat/HoriChatBox" unique_id=78220194 instance=ExtResource("11_ywiu8")]
+layout_mode = 1
+offset_right = 414.0
+offset_bottom = 266.0
+
+[node name="PaperChatBubble3" parent="Chat/HoriChatBox" unique_id=1941659615 instance=ExtResource("11_ywiu8")]
+layout_mode = 1
+offset_right = 414.0
+offset_bottom = 266.0
+
+[node name="PaperChatBubble4" parent="Chat/HoriChatBox" unique_id=373908999 instance=ExtResource("11_ywiu8")]
+layout_mode = 1
+offset_right = 414.0
+offset_bottom = 266.0
+
+[node name="PaperChatBubble5" parent="Chat/HoriChatBox" unique_id=1718909165 instance=ExtResource("11_ywiu8")]
+layout_mode = 1
+offset_right = 414.0
+offset_bottom = 266.0
+
+[node name="VIGNETTE" type="TextureRect" parent="." unique_id=682077850]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(960, 540)
+texture = ExtResource("3_vue6v")
+
+[node name="Control" type="Control" parent="." unique_id=164043833]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1733955085]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -576.0
+offset_right = 576.0
+offset_bottom = 340.0
+grow_horizontal = 2
+scale = Vector2(1.675, 1.675)
+pivot_offset = Vector2(576, 0)
+color = Color(0.1254902, 0.06666667, 0.05490196, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="." unique_id=2056588363]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -576.0
+offset_right = 576.0
+offset_bottom = 340.0
+grow_horizontal = 2
+grow_vertical = 0
+rotation = 3.1415927
+scale = Vector2(1.675, 1.675)
+pivot_offset = Vector2(576, 0)
+color = Color(0.1254902, 0.06666667, 0.05490196, 1)
+
+[node name="TRANSITIONS" type="AnimationPlayer" parent="." unique_id=81834957 groups=["transition_player"]]
+libraries/ = SubResource("AnimationLibrary_gjhuc")
+speed_scale = 0.379
+
+[node name="SCREENSPACE_TRANSITIONS" type="AnimationPlayer" parent="." unique_id=1083921592 groups=["screenspace_transitions"]]
+libraries/ = SubResource("AnimationLibrary_gnw8a")
+speed_scale = 0.919
+
+[node name="MAE" parent="." unique_id=1828508563 instance=ExtResource("6_dhn8p")]
+transform = Transform3D(0.36074305, 0, -1.0719261, 0, 1.131, 0, 1.0719261, 0, 0.36074305, 1.556, 0.633, -2.634)
+current_pose = "standing"
+
+[node name="NECKLACE2" parent="MAE/ineedfoodandiwantfood_v29/metarig/Skeleton3D" parent_id_path=PackedInt32Array(1828508563, 1773768761, 1199014828) index="3" unique_id=1229512042]
+material_overlay = ExtResource("8_vivak")
+
+[node name="mesh_head" parent="MAE/ineedfoodandiwantfood_v29/metarig/Skeleton3D" parent_id_path=PackedInt32Array(1828508563, 1773768761, 1199014828) index="5" unique_id=802320664]
+"blend_shapes/Mouth Open" = 0.875
+blend_shapes/LookUp = 0.0
+blend_shapes/LookLeft = 1.0
+"blend_shapes/Eye Tilt" = 0.0
+
+[node name="MAE_TRANSFORMS" type="Node" parent="." unique_id=111244202]
+script = ExtResource("7_ps64c")
+mae_path = NodePath("../MAE")
+
+[node name="sewer_standing" type="Marker3D" parent="MAE_TRANSFORMS" unique_id=1755433244]
+transform = Transform3D(0.36074305, 0, -1.0719261, 0, 1.131, 0, 1.0719261, 0, 0.36074305, 1.556, 0.633, -2.634)
+
+[node name="room_standing" type="Marker3D" parent="MAE_TRANSFORMS" unique_id=1156425436]
+transform = Transform3D(-0.92166394, 9.6063985e-08, 0.5494219, 0, 1.073, -1.8760927e-07, -0.5494219, -1.6114883e-07, -0.92166394, 5.117, 0.719, -0.053)
+
+[node name="room_sitting" type="Marker3D" parent="MAE_TRANSFORMS" unique_id=1918304562]
+transform = Transform3D(-0.9498967, -0.06372034, -0.48400405, 0, 1.058863, -0.13940197, 0.48818046, -0.12398641, -0.9417702, 6.704611, 0.994, 2.1390939)
+
+[node name="sewer_sitting" type="Marker3D" parent="MAE_TRANSFORMS" unique_id=1119426121]
+transform = Transform3D(-0.46708903, 0.08090902, -1.3618537, 0, 1.4394618, 0.0855198, 1.3642551, 0.027701357, -0.46626687, 1.36, 0.972, 3.301)
+
+[editable path="sewer_room"]
+[editable path="BLU/BluBotTransit"]
+[editable path="MAE"]
+[editable path="MAE/ineedfoodandiwantfood_v29"]

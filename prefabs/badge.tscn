@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://bru1s1hf44w7y"]
+
+[node name="badge" type="TextureRect" unique_id=1359153533]
+custom_minimum_size = Vector2(32, 32)
+offset_right = 40.0
+offset_bottom = 40.0
+size_flags_vertical = 4
+expand_mode = 1

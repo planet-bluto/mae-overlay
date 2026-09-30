@@ -1,0 +1,14 @@
+[remap]
+
+importer="import_gif_to_animated_texture"
+type="AnimatedTexture"
+uid="uid://cx77l4tiugney"
+path="res://.godot/imported/emote_loading.gif-fa6910ce1702e03d43c7fe989c1c5857.tres"
+
+[deps]
+
+source_file="res://sprites/emote_loading.gif"
+dest_files=["res://.godot/imported/emote_loading.gif-fa6910ce1702e03d43c7fe989c1c5857.tres"]
+
+[params]
+

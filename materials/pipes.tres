@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://c3e7n2qq5d6ou"]
+
+[ext_resource type="Texture2D" uid="uid://dolgc4ccqru38" path="res://textures/pipes.png" id="1_uikag"]
+
+[resource]
+resource_name = "pipes"
+albedo_texture = ExtResource("1_uikag")
+metallic = 0.5
+texture_filter = 0

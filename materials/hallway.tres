@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://c6kxj7dq1jb5m"]
+
+[ext_resource type="Texture2D" uid="uid://dshv14ole4e5q" path="res://textures/hallway_stuff.png" id="1_h42we"]
+
+[resource]
+resource_name = "hallway"
+albedo_texture = ExtResource("1_h42we")
+metallic = 0.5
+texture_filter = 0

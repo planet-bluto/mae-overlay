@@ -1,0 +1,56 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="MaeOverlay"
+run/main_scene="uid://b0vhxwskon38b"
+config/features=PackedStringArray("4.6", "Forward Plus")
+config/icon="res://icon.svg"
+
+[autoload]
+
+Socket="*uid://c6qdx5xxpglbh"
+Utils="*uid://daad4skgetvsa"
+ViewportManager="*uid://bn3ggvm5s21kk"
+SceneManager="*uid://dh2ieaj0ysxjn"
+WindowTexture="*uid://ckm1vjxkverfh"
+StaticTexture="*uid://kcmjngq7p6vu"
+PosterChatTexture="*uid://kh4kv841fvy1"
+Visuals="*uid://dgu7r44fwo2sh"
+Chat="*uid://f78frxd0rrkk"
+HTTP="*uid://crdu0owp41mdp"
+StorageController="*uid://dt2nn38m27riu"
+RedeemManager="*uid://bkiyy275wuslf"
+
+[display]
+
+window/size/viewport_width=1920
+window/size/viewport_height=1080
+window/size/window_width_override=1280
+window/size/window_height_override=720
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/magick_dumps/plugin.cfg")
+
+[global_group]
+
+transition_player=""
+screenspace_transitions=""
+screenspace_chat=""
+
+[physics]
+
+3d/physics_engine="Jolt Physics"
+
+[rendering]
+
+rendering_device/driver.windows="d3d12"

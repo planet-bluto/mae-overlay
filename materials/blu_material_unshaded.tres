@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://ddqsgvmc4pkpf"]
+
+[ext_resource type="Shader" uid="uid://co3807vh1l3xk" path="res://materials/basic_toon_texture.tres" id="1_iuei0"]
+[ext_resource type="Texture2D" uid="uid://dln6ggcxm7s86" path="res://textures/blu_texture.png" id="2_h0kl1"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_iuei0")
+shader_parameter/LIGHT_SENSITIVITY = 0.0
+shader_parameter/wrap = 0.0
+shader_parameter/use_shadows = true
+shader_parameter/swatch_base = ExtResource("2_h0kl1")
+shader_parameter/swatch_shade = ExtResource("2_h0kl1")

@@ -1,0 +1,174 @@
+[gd_scene format=3 uid="uid://qx5vwj0wuxg5"]
+
+[ext_resource type="Script" uid="uid://user5mc5n64i" path="res://classes/chat_bubble.gd" id="1_u2lat"]
+[ext_resource type="Script" uid="uid://dld562dqhbiyx" path="res://classes/badge_container.gd" id="2_ff87h"]
+[ext_resource type="Texture2D" uid="uid://jcg3bnbq34nb" path="res://sprites/hori_chat_bubble_base.png" id="2_yxern"]
+[ext_resource type="FontFile" uid="uid://dh4es3yycyaa3" path="res://fonts/DoHyeon-Regular.ttf" id="4_4k7xf"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_yxern"]
+content_margin_left = 6.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+
+[sub_resource type="Animation" id="Animation_yxern"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("InnerTransform:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("InnerTransform:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_4k7xf"]
+resource_name = "spawn"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("InnerTransform:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.033333335, 0.06666667, 0.1, 0.13333334, 0.16666667, 0.2, 0.23333333, 0.26666668, 0.3, 0.33333334, 0.36666667, 0.4, 0.43333334, 0.46666667, 0.5, 0.53333336, 0.56666666, 0.6, 0.6333333, 0.6666667, 0.7, 0.73333335, 0.76666665, 0.8, 0.8333333, 0.8666667, 0.9, 0.93333334, 0.96666664, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0, -100.335), Vector2(0, -85.31435), Vector2(0, -71.66121), Vector2(0, -59.315235), Vector2(0, -48.216274), Vector2(0, -38.30403), Vector2(0, -29.518341), Vector2(0, -21.79889), Vector2(0, -15.085487), Vector2(0, -9.317886), Vector2(0, -4.4358444), Vector2(0, -0.37913513), Vector2(0, 2.912468), Vector2(0, 5.499237), Vector2(0, 7.4413834), Vector2(0, 8.799126), Vector2(0, 9.632744), Vector2(0, 10.002426), Vector2(0, 9.968445), Vector2(0, 9.591034), Vector2(0, 8.930412), Vector2(0, 8.046829), Vector2(0, 7.0005035), Vector2(0, 5.8516846), Vector2(0, 4.6606216), Vector2(0, 3.487526), Vector2(0, 2.3926392), Vector2(0, 1.4362106), Vector2(0, 0.67848206), Vector2(0, 0.17966461), Vector2(0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("InnerTransform:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.033333335, 0.06666667, 0.1, 0.13333334, 0.16666667, 0.2, 0.23333333, 0.26666668, 0.3, 0.33333334, 0.36666667, 0.4, 0.43333334, 0.46666667, 0.5, 0.53333336, 0.56666666, 0.6, 0.6333333, 0.6666667, 0.7, 0.73333335, 0.76666665, 0.8, 0.8333333, 0.8666667, 0.9, 0.93333334, 0.96666664, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 0.09670383), Color(1, 1, 1, 0.18696296), Color(1, 1, 1, 0.2710001), Color(1, 1, 1, 0.349037), Color(1, 1, 1, 0.42129636), Color(1, 1, 1, 0.48799998), Color(1, 1, 1, 0.5493704), Color(1, 1, 1, 0.6056296), Color(1, 1, 1, 0.657), Color(1, 1, 1, 0.70370376), Color(1, 1, 1, 0.745963), Color(1, 1, 1, 0.784), Color(1, 1, 1, 0.81803703), Color(1, 1, 1, 0.8482963), Color(1, 1, 1, 0.875), Color(1, 1, 1, 0.8983704), Color(1, 1, 1, 0.91862965), Color(1, 1, 1, 0.936), Color(1, 1, 1, 0.9507037), Color(1, 1, 1, 0.962963), Color(1, 1, 1, 0.973), Color(1, 1, 1, 0.981037), Color(1, 1, 1, 0.9872963), Color(1, 1, 1, 0.992), Color(1, 1, 1, 0.9953704), Color(1, 1, 1, 0.99762964), Color(1, 1, 1, 0.999), Color(1, 1, 1, 0.9997037), Color(1, 1, 1, 0.999963), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_l1pt0"]
+_data = {
+&"RESET": SubResource("Animation_yxern"),
+&"spawn": SubResource("Animation_4k7xf")
+}
+
+[node name="PaperChatBubble" type="Control" unique_id=1221184729]
+custom_minimum_size = Vector2(414, 266)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -1506.0
+offset_bottom = -814.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset_ratio = Vector2(0.5, 0.5)
+script = ExtResource("1_u2lat")
+HEADER_NODES = Array[NodePath]([NodePath("InnerTransform/Offset/HBoxContainer/ChatAuthor")])
+BADGE_CONTAINER_NODES = Array[NodePath]([NodePath("InnerTransform/Offset/HBoxContainer/Badges")])
+CONTENT_NODES = Array[NodePath]([NodePath("InnerTransform/Offset/ChatContent")])
+
+[node name="InnerTransform" type="Control" parent="." unique_id=1239639883]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Offset" type="Control" parent="InnerTransform" unique_id=1297149337]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset_ratio = Vector2(0.5, 0.5)
+
+[node name="HoriChatBubbleBase" type="TextureRect" parent="InnerTransform/Offset" unique_id=1905472511]
+layout_mode = 0
+offset_left = -15.0
+offset_top = -46.999992
+offset_right = 449.0
+offset_bottom = 301.0
+texture = ExtResource("2_yxern")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="InnerTransform/Offset" unique_id=134687848]
+layout_mode = 0
+offset_left = 15.0
+offset_top = 9.0
+offset_right = 372.0
+offset_bottom = 57.0
+
+[node name="Badges" type="HBoxContainer" parent="InnerTransform/Offset/HBoxContainer" unique_id=1179204284]
+layout_mode = 2
+script = ExtResource("2_ff87h")
+badge_size = 26.0
+
+[node name="ChatAuthor" type="RichTextLabel" parent="InnerTransform/Offset/HBoxContainer" unique_id=167000443]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 20
+theme_override_fonts/normal_font = ExtResource("4_4k7xf")
+theme_override_fonts/bold_font = ExtResource("4_4k7xf")
+theme_override_fonts/bold_italics_font = ExtResource("4_4k7xf")
+theme_override_fonts/italics_font = ExtResource("4_4k7xf")
+theme_override_fonts/mono_font = ExtResource("4_4k7xf")
+theme_override_font_sizes/normal_font_size = 24
+theme_override_font_sizes/bold_font_size = 24
+theme_override_font_sizes/bold_italics_font_size = 24
+theme_override_font_sizes/italics_font_size = 24
+theme_override_font_sizes/mono_font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxEmpty_yxern")
+bbcode_enabled = true
+text = "ChatAuthor"
+scroll_active = false
+autowrap_mode = 0
+vertical_alignment = 1
+
+[node name="ChatContent" type="RichTextLabel" parent="InnerTransform/Offset" unique_id=1489814601]
+layout_mode = 0
+offset_left = 11.0
+offset_top = 56.0
+offset_right = 396.0
+offset_bottom = 252.0
+theme_override_colors/default_color = Color(0.5686275, 0.4117647, 0.27450982, 1)
+theme_override_fonts/normal_font = ExtResource("4_4k7xf")
+theme_override_fonts/bold_font = ExtResource("4_4k7xf")
+theme_override_fonts/bold_italics_font = ExtResource("4_4k7xf")
+theme_override_fonts/italics_font = ExtResource("4_4k7xf")
+theme_override_fonts/mono_font = ExtResource("4_4k7xf")
+theme_override_font_sizes/normal_font_size = 34
+theme_override_font_sizes/bold_font_size = 34
+theme_override_font_sizes/bold_italics_font_size = 34
+theme_override_font_sizes/italics_font_size = 34
+theme_override_font_sizes/mono_font_size = 34
+bbcode_enabled = true
+text = "text text text text text text text text text text text text text text text text text "
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ANIMS" type="AnimationPlayer" parent="." unique_id=1180682509]
+libraries/ = SubResource("AnimationLibrary_l1pt0")
+autoplay = &"spawn"
+speed_scale = 1.994

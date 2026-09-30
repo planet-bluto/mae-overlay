@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://b4qthxiwclm1n"]
+
+[ext_resource type="Texture2D" uid="uid://bd2yea0gwxgxw" path="res://textures/bars.png" id="1_7hmne"]
+
+[resource]
+resource_name = "Material.004"
+transparency = 1
+albedo_texture = ExtResource("1_7hmne")
+metallic = 0.5
+texture_filter = 0

@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://t7ob1sgagm8a"]
+
+[ext_resource type="Texture2D" uid="uid://cd0vxbe0vns4a" path="res://rigs/mae/tex_eye.png" id="1_4b6xs"]
+
+[resource]
+transparency = 1
+shading_mode = 0
+albedo_texture = ExtResource("1_4b6xs")
+texture_filter = 0

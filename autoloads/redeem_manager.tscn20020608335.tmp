@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://bkiyy275wuslf"]
+
+[ext_resource type="Script" uid="uid://f2tdlufxjmke" path="res://autoloads/redeem_manager.gd" id="1_hsbwb"]
+[ext_resource type="Script" uid="uid://bbwcb4e07d658" path="res://classes/redeem.gd" id="2_songt"]
+[ext_resource type="Script" uid="uid://cqulk1shgsy6p" path="res://classes/reward_data.gd" id="3_1yvfl"]
+[ext_resource type="Script" uid="uid://cvkx31wdrysdn" path="res://classes/built_in_redeem.gd" id="3_songt"]
+
+[sub_resource type="Resource" id="Resource_1yvfl"]
+script = ExtResource("3_1yvfl")
+title = "Did you see that??"
+prompt = "👀 👀 👀"
+metadata/_custom_type_script = "uid://cqulk1shgsy6p"
+
+[sub_resource type="Resource" id="Resource_xadsg"]
+script = ExtResource("3_songt")
+name = "Did you see that??"
+data = SubResource("Resource_1yvfl")
+metadata/_custom_type_script = "uid://cvkx31wdrysdn"
+
+[node name="RedeemManager" type="Node" unique_id=326552492]
+script = ExtResource("1_hsbwb")
+DEFAULTS = Dictionary[String, ExtResource("2_songt")]({
+"noticing": SubResource("Resource_xadsg")
+})

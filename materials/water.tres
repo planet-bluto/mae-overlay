@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bhf1raoep620h"]
+
+[resource]
+resource_name = "water"
+transparency = 1
+cull_mode = 2
+albedo_color = Color(0.053024, 0.075318, 0.030301, 0.436893)
+metallic = 0.5
+texture_filter = 0

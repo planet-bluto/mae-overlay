@@ -1,0 +1,128 @@
+[remap]
+
+importer="scene"
+importer_version=1
+type="PackedScene"
+uid="uid://j5hsdmt5ed1k"
+path="res://.godot/imported/sewer_room.obj-99146385a5028e3d2f1dc56b58d9a456.scn"
+
+[deps]
+
+source_file="res://objs/sewer_room.obj"
+dest_files=["res://.godot/imported/sewer_room.obj-99146385a5028e3d2f1dc56b58d9a456.scn"]
+
+[params]
+
+nodes/root_type=""
+nodes/root_name=""
+nodes/root_script=null
+nodes/apply_root_scale=true
+nodes/root_scale=1.0
+nodes/import_as_skeleton_bones=false
+nodes/use_name_suffixes=true
+nodes/use_node_type_suffixes=true
+meshes/ensure_tangents=true
+meshes/generate_lods=true
+meshes/create_shadow_meshes=true
+meshes/light_baking=1
+meshes/lightmap_texel_size=0.2
+meshes/force_disable_compression=false
+skins/use_named_skins=true
+animation/import=true
+animation/fps=30
+animation/trimming=false
+animation/remove_immutable_tracks=true
+animation/import_rest_as_RESET=false
+import_script/path=""
+materials/extract=0
+materials/extract_format=0
+materials/extract_path=""
+_subresources={
+"materials": {
+"Material": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://materials/Material.tres",
+"use_external/path": "uid://bvrxkjdnw4ka5"
+},
+"Material.001": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://materials/Material.001.tres",
+"use_external/path": "uid://db1wkbw4x5085"
+},
+"Material.002": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://materials/Material.002.tres",
+"use_external/path": "uid://c7bw7xflmrgw8"
+},
+"Material.003": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://materials/Material.003.tres",
+"use_external/path": "uid://b5es5t7s615ld"
+},
+"Material.004": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://materials/Material.004.tres",
+"use_external/path": "uid://b4qthxiwclm1n"
+},
+"Material.006": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://materials/Material.006.tres",
+"use_external/path": "uid://duqf14urncan8"
+},
+"graphiti": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://materials/graphiti.tres",
+"use_external/path": "uid://bf4l747kb2soo"
+},
+"guts,_furniture": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://materials/guts,_furniture.tres",
+"use_external/path": "uid://d04yaw577poss"
+},
+"hallway": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://materials/hallway.tres",
+"use_external/path": "uid://c6kxj7dq1jb5m"
+},
+"more_posters": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://materials/more_posters.tres",
+"use_external/path": "uid://j5242mnodtjd"
+},
+"pipes": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://materials/pipes.tres",
+"use_external/path": "uid://c3e7n2qq5d6ou"
+},
+"poster": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://materials/poster.tres",
+"use_external/path": "uid://b03ism647xlcd"
+},
+"shelf_figures": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://materials/shelf_figures.tres",
+"use_external/path": "uid://cn8rwug0yp84l"
+},
+"shelfstuff": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://materials/shelfstuff.tres",
+"use_external/path": "uid://bodaeoxxsb5j8"
+},
+"stuffff": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://materials/stuffff.tres",
+"use_external/path": "uid://ct6jxn0h2421h"
+},
+"trash": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://materials/trash.tres",
+"use_external/path": "uid://6bk1ohidx66l"
+},
+"water": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://materials/water.tres",
+"use_external/path": "uid://bhf1raoep620h"
+}
+}
+}

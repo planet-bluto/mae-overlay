@@ -1,0 +1,27 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://c2qwoav60kyx3"]
+
+[ext_resource type="Shader" uid="uid://bp3pt76q3nrdq" path="res://materials/basic_BLU_texture.tres" id="1_u2u75"]
+[ext_resource type="Texture2D" uid="uid://d1bhwqihrmnia" path="res://textures/blu_texture.png" id="2_vvl4l"]
+[ext_resource type="Texture2D" uid="uid://cb42kbc0qdpll" path="res://textures/blu_texture_shade.png" id="3_kheld"]
+
+[sub_resource type="Gradient" id="Gradient_u2u75"]
+offsets = PackedFloat32Array(0.000620966)
+colors = PackedColorArray(0.0823529, 0.0823529, 0.0823529, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_vvl4l"]
+gradient = SubResource("Gradient_u2u75")
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_kheld"]
+gradient = SubResource("Gradient_u2u75")
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_u2u75")
+shader_parameter/LIGHT_SENSITIVITY = 1.0
+shader_parameter/wrap = 0.294000013965
+shader_parameter/use_shadows = false
+shader_parameter/swatch_base = ExtResource("2_vvl4l")
+shader_parameter/swatch_shade = ExtResource("3_kheld")
+shader_parameter/swatch_dark_base = SubResource("GradientTexture1D_vvl4l")
+shader_parameter/swatch_dark_shade = SubResource("GradientTexture1D_kheld")
+shader_parameter/dark_mix = 0.0

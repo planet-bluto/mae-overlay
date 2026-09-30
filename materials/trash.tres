@@ -1,0 +1,12 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://6bk1ohidx66l"]
+
+[ext_resource type="Texture2D" uid="uid://bd2yea0gwxgxw" path="res://textures/bars.png" id="1_034qb"]
+
+[resource]
+resource_name = "trash"
+transparency = 2
+alpha_scissor_threshold = 0.5
+alpha_antialiasing_mode = 0
+albedo_texture = ExtResource("1_034qb")
+metallic = 0.5
+texture_filter = 0

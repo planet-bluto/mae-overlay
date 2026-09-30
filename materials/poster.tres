@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://b03ism647xlcd"]
+
+[ext_resource type="Texture2D" uid="uid://der3xmwp3mq7d" path="res://textures/poster.png" id="1_4qln7"]
+
+[resource]
+resource_name = "poster"
+transparency = 1
+albedo_texture = ExtResource("1_4qln7")
+metallic = 0.5
+texture_filter = 0

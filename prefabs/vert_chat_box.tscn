@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://c50usnu50xxbt"]
+
+[ext_resource type="Script" uid="uid://bx2fdploqm6yv" path="res://classes/vert_chat_box.gd" id="1_deswi"]
+[ext_resource type="PackedScene" uid="uid://qx5vwj0wuxg5" path="res://prefabs/hori_chat_bubble.tscn" id="2_522rd"]
+
+[node name="VertChatBox" type="Control" unique_id=2033873912]
+layout_mode = 3
+anchors_preset = 9
+anchor_bottom = 1.0
+offset_bottom = -1080.0
+grow_vertical = 2
+scale = Vector2(0.896, 0.896)
+script = ExtResource("1_deswi")
+CHAT_BUBBLE_PREFAB = ExtResource("2_522rd")
+
+[node name="PaperChatBubble" parent="." unique_id=1221184729 instance=ExtResource("2_522rd")]
+layout_mode = 1
+offset_right = 414.0
+offset_bottom = 266.0
+
+[node name="PaperChatBubble2" parent="." unique_id=1405009779 instance=ExtResource("2_522rd")]
+layout_mode = 1
+offset_right = 414.0
+offset_bottom = 266.0
+
+[node name="PaperChatBubble3" parent="." unique_id=1155556192 instance=ExtResource("2_522rd")]
+layout_mode = 1
+offset_right = 414.0
+offset_bottom = 266.0

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="DMWBWigglePositionProperties3D" load_steps=2 format=3 uid="uid://b2k8f2qfypeul"]
+
+[ext_resource type="Script" uid="uid://b7bfil4ldkljd" path="res://addons/wigglebone/wiggle_position_properties_3d.gd" id="1_hwvs2"]
+
+[resource]
+script = ExtResource("1_hwvs2")
+spring_freq = 1.0
+linear_damp = 5.0
+force_scale = 25.0
+linear_scale = 1.0
+max_distance = 0.1
+gravity = Vector3(0, 0, 0)
+metadata/_custom_type_script = "uid://b7bfil4ldkljd"

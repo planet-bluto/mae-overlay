@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://db1wkbw4x5085"]
+
+[ext_resource type="Texture2D" uid="uid://doqixdsnpsljx" path="res://textures/sewage_covers_3.png" id="1_nth4e"]
+
+[resource]
+resource_name = "Material.001"
+albedo_texture = ExtResource("1_nth4e")
+metallic = 0.5
+texture_filter = 0

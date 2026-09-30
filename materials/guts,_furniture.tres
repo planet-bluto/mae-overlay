@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://d04yaw577poss"]
+
+[ext_resource type="Texture2D" uid="uid://c4i2i6b6m6pv0" path="res://textures/blood.guts.posters.monitor.png" id="1_830kr"]
+
+[resource]
+resource_name = "guts,_furniture"
+albedo_texture = ExtResource("1_830kr")
+metallic = 0.5
+texture_filter = 0

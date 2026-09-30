@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://mm318niaf2lg"]
+
+[ext_resource type="Script" uid="uid://bahwamkmae05i" path="res://prefabs/ndi_texture_source.gd" id="1_l1g7n"]
+
+[node name="NDITextureSource" type="Node" unique_id=1850720557]
+script = ExtResource("1_l1g7n")
+
+[node name="SubViewport" type="SubViewport" parent="." unique_id=1106959228]
+transparent_bg = true
+canvas_item_default_texture_filter = 0
+render_target_clear_mode = 1
+render_target_update_mode = 3
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="SubViewport" unique_id=484347750]
+offset_right = 40.0
+offset_bottom = 40.0
+volume_db = -80.0
+autoplay = true

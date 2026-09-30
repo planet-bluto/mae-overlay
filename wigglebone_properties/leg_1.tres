@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="DMWBWiggleRotationProperties3D" load_steps=2 format=3 uid="uid://dktl0u21uhec7"]
+
+[ext_resource type="Script" uid="uid://bcg758xsn8api" path="res://addons/wigglebone/wiggle_rotation_properties_3d.gd" id="1_3xolf"]
+
+[resource]
+script = ExtResource("1_3xolf")
+spring_freq = 1.0
+angular_damp = 14.39
+force_scale = 180.0
+linear_scale = 6000.0
+swing_span = 0.809658
+gravity = Vector3(0, -4.325, -1.245)
+metadata/_custom_type_script = "uid://bcg758xsn8api"

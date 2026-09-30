@@ -1,0 +1,12 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://y7cv6muihwyq"]
+
+[ext_resource type="Shader" uid="uid://b8lc7daolhc7y" path="res://materials/basic_MAE_texture.tres" id="1_fbim6"]
+[ext_resource type="Texture2D" uid="uid://idc1816xarl0" path="res://rigs/mae/tex_shirt.png" id="2_fbim6"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_fbim6")
+shader_parameter/LIGHT_SENSITIVITY = 1.0
+shader_parameter/wrap = 0.294000013965
+shader_parameter/use_shadows = true
+shader_parameter/swatch_base = ExtResource("2_fbim6")

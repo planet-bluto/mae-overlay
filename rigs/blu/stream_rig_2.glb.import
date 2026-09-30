@@ -1,0 +1,80 @@
+[remap]
+
+importer="scene"
+importer_version=1
+type="PackedScene"
+uid="uid://t18u00poo7su"
+path="res://.godot/imported/stream_rig_2.glb-493f001e23af037ee6145e2656e307e3.scn"
+
+[deps]
+
+source_file="res://rigs/blu/stream_rig_2.glb"
+dest_files=["res://.godot/imported/stream_rig_2.glb-493f001e23af037ee6145e2656e307e3.scn"]
+
+[params]
+
+nodes/root_type=""
+nodes/root_name=""
+nodes/root_script=null
+nodes/apply_root_scale=true
+nodes/root_scale=1.0
+nodes/import_as_skeleton_bones=false
+nodes/use_name_suffixes=true
+nodes/use_node_type_suffixes=true
+meshes/ensure_tangents=true
+meshes/generate_lods=true
+meshes/create_shadow_meshes=true
+meshes/light_baking=1
+meshes/lightmap_texel_size=0.2
+meshes/force_disable_compression=false
+skins/use_named_skins=true
+animation/import=true
+animation/fps=30
+animation/trimming=false
+animation/remove_immutable_tracks=true
+animation/import_rest_as_RESET=false
+import_script/path=""
+materials/extract=0
+materials/extract_format=0
+materials/extract_path=""
+_subresources={
+"materials": {
+"BLACK": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://materials/black.tres",
+"use_external/path": "uid://cpjtoj03g7tox"
+},
+"BLU_MATERIAL": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://materials/blu_material.tres",
+"use_external/path": "uid://c2qwoav60kyx3"
+},
+"BLU_MATERIAL_UNSHADED": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://materials/blu_material_unshaded.tres",
+"use_external/path": "uid://ddqsgvmc4pkpf"
+},
+"FACE.002": {
+"use_external/enabled": true,
+"use_external/fallback_path": "",
+"use_external/path": "uid://boq5wdnw4kngn"
+},
+"FingerScreen": {
+"use_external/enabled": true,
+"use_external/fallback_path": "",
+"use_external/path": "uid://c6jcalbqwr78m"
+},
+"OH_Outline_Material.005": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://materials/outline.tres",
+"use_external/path": "uid://cvr3jbvlwaoax"
+},
+"OUTLINE": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://materials/outline.tres",
+"use_external/path": "uid://cvr3jbvlwaoax"
+}
+}
+}
+gltf/naming_version=2
+gltf/embedded_image_handling=1

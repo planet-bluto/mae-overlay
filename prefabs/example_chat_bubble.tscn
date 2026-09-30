@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://bcmsr252gx130"]
+
+[ext_resource type="Script" uid="uid://user5mc5n64i" path="res://classes/chat_bubble.gd" id="1_clod8"]
+[ext_resource type="Script" uid="uid://dld562dqhbiyx" path="res://classes/badge_container.gd" id="3_gevru"]
+
+[node name="ExampleChatBubble" type="Control" unique_id=1221184729]
+custom_minimum_size = Vector2(283, 119)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -1637.0
+offset_bottom = -961.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_clod8")
+HEADER_NODES = Array[NodePath]([NodePath("HBoxContainer/RichTextLabel2")])
+BADGE_CONTAINER_NODES = Array[NodePath]([NodePath("HBoxContainer/Badges")])
+CONTENT_NODES = Array[NodePath]([NodePath("Control/RichTextLabel")])
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=134687848]
+layout_mode = 0
+offset_right = 286.0
+offset_bottom = 40.0
+
+[node name="Badges" type="HBoxContainer" parent="HBoxContainer" unique_id=1179204284]
+layout_mode = 2
+script = ExtResource("3_gevru")
+badge_size = 8.0
+
+[node name="RichTextLabel2" type="RichTextLabel" parent="HBoxContainer" unique_id=167000443]
+layout_mode = 2
+size_flags_horizontal = 3
+bbcode_enabled = true
+text = "Header"
+
+[node name="Control" type="Control" parent="." unique_id=1944576030]
+anchors_preset = 0
+offset_top = 21.0
+offset_right = 40.0
+offset_bottom = 61.0
+
+[node name="RichTextLabel" type="RichTextLabel" parent="Control" unique_id=1489814601]
+layout_mode = 0
+offset_right = 284.0
+offset_bottom = 102.0
+bbcode_enabled = true
+text = "text text text text text text text text text text text text text text text text text "

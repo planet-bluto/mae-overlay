@@ -1,0 +1,182 @@
+# Blender 5.0.1 MTL File: 'sewer_room.blend'
+# www.blender.org
+
+newmtl BLANK_SCREEN_MATERIAL
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd E:/projects/mae-overlay/textures/screen_placeholder_text.png
+
+newmtl Material
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd E:/projects/mae-overlay/textures/Sewer_Texture.png
+map_d E:/projects/mae-overlay/textures/Sewer_Texture.png
+
+newmtl Material.001
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd E:/projects/mae-overlay/textures/sewage_covers_3.png
+map_d E:/projects/mae-overlay/textures/sewage_covers_3.png
+
+newmtl Material.002
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.000000 0.000000 0.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl Material.003
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.000000 0.000000 0.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 0.526316
+illum 9
+
+newmtl Material.004
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd E:/projects/mae-overlay/textures/bars.png
+map_d E:/projects/mae-overlay/textures/bars.png
+
+newmtl Material.006
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.000000 0.000000 0.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 0.303015
+illum 9
+
+newmtl graphiti
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd E:/projects/mae-overlay/textures/graphiti.png
+map_d E:/projects/mae-overlay/textures/graphiti.png
+
+newmtl guts,_furniture
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd E:/projects/mae-overlay/textures/blood.guts.posters.monitor.png
+map_d E:/projects/mae-overlay/textures/blood.guts.posters.monitor.png
+
+newmtl hallway
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd E:/projects/mae-overlay/textures/hallway_stuff.png
+map_d E:/projects/mae-overlay/textures/hallway_stuff.png
+
+newmtl more_posters
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd E:/projects/mae-overlay/textures/STUFFS.png
+map_d E:/projects/mae-overlay/textures/STUFFS.png
+
+newmtl pipes
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd E:/projects/mae-overlay/textures/pipes.png
+
+newmtl poster
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd E:/projects/mae-overlay/textures/poster.png
+map_d E:/projects/mae-overlay/textures/poster.png
+
+newmtl shelf_figures
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+illum 2
+map_Kd E:/projects/mae-overlay/textures/Figures.png
+map_d E:/projects/mae-overlay/textures/Figures.png
+
+newmtl shelfstuff
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd E:/projects/mae-overlay/textures/shelfstuff.png
+map_d E:/projects/mae-overlay/textures/shelfstuff.png
+
+newmtl stuffff
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd E:/projects/mae-overlay/textures/sttuuuuufff.png
+
+newmtl trash
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd E:/projects/mae-overlay/textures/bars.png
+map_d E:/projects/mae-overlay/textures/bars.png
+
+newmtl water
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.053024 0.075318 0.030301
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 0.436893
+illum 9
