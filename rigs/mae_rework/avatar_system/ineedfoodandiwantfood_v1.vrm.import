@@ -41,10 +41,40 @@ materials/extract_format=0
 materials/extract_path=""
 _subresources={
 "materials": {
+"OH_Outline_Material": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://materials/outline.tres",
+"use_external/path": "uid://cvr3jbvlwaoax"
+},
 "pixel censor shader": {
 "use_external/enabled": true,
 "use_external/fallback_path": "res://rigs/mae_rework/avatar_system/Materials/pixelCensor.tres",
 "use_external/path": "uid://b3qkkbyhc8ndr"
+},
+"tex_eye": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://materials/mae_tex_eye_fix.tres",
+"use_external/path": "uid://t7ob1sgagm8a"
+},
+"tex_mae": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://materials/mae_tex_mae.tres",
+"use_external/path": "uid://dmxhma2wayhvx"
+},
+"tex_mae.001": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://materials/mae_tex_mae_2.tres",
+"use_external/path": "uid://bxko2nfwkxyhy"
+},
+"tex_organs": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://materials/mae_tex_organs.tres",
+"use_external/path": "uid://xyx1hemcivv6"
+},
+"tex_shirt": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://materials/mae_tex_shirt.tres",
+"use_external/path": "uid://y7cv6muihwyq"
 }
 }
 }

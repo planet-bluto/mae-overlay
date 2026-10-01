@@ -32,6 +32,7 @@ RedeemManager="*uid://bkiyy275wuslf"
 PopupManager="*uid://dd6fgb8k8lui5"
 GlobalSoundManager="*uid://7a1litnca781"
 VmcPlugin="*uid://hqmhlp0p4arm"
+WarudoSocket="*uid://iel4tp10h408"
 
 [display]
 

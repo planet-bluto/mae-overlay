@@ -66,6 +66,7 @@ func _handle_scene_swap_transitions(prev_scene: Scene, new_scene: Scene):
 		TRANSITIONS.play_with_capture(prev_scene.id + "_out")
 		SCREENSPACE_TRANSITIONS.play_with_capture("out")
 		await get_tree().create_timer(0.9).timeout
+		WarudoSocket.send(new_scene.mae_pose)
 		scene_changed_visibly.emit(prev_scene, new_scene)
 		SCREENSPACE_CHAT.visible = new_scene.has_chat
 		print('new_scene.name + "_in": ', new_scene.id + "_in")

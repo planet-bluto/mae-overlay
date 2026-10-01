@@ -36,6 +36,9 @@ var vmc_remap = { #This was added by me because I realized vmc sender/animations
 	"Brows down": "BrowDown"
 }
 func set_animation(animation_name: String, value: float):
+	#print("animation_name: ", animation_name)
+	#print("value: ", value)
+	#print("")
 	var mapped = vmc_remap.get(animation_name, animation_name)
 	if animation_names.find(mapped) != -1:
 		if listen_to_vmc:

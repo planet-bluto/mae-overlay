@@ -1,7 +1,7 @@
 [gd_resource type="ShaderMaterial" format=3 uid="uid://dmxhma2wayhvx"]
 
 [ext_resource type="Shader" uid="uid://b8lc7daolhc7y" path="res://materials/basic_MAE_texture.tres" id="1_pihql"]
-[ext_resource type="Texture2D" uid="uid://c1tr20v7pc12r" path="res://rigs/mae/tex_mae.png" id="2_5hrba"]
+[ext_resource type="Texture2D" uid="uid://5ffy47qted1t" path="res://rigs/mae_rework/avatar_system/Materials/tex_mae.png" id="2_pihql"]
 
 [resource]
 render_priority = 0
@@ -9,4 +9,4 @@ shader = ExtResource("1_pihql")
 shader_parameter/LIGHT_SENSITIVITY = 1.0
 shader_parameter/wrap = 0.314000014915
 shader_parameter/use_shadows = false
-shader_parameter/swatch_base = ExtResource("2_5hrba")
+shader_parameter/swatch_base = ExtResource("2_pihql")

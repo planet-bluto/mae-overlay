@@ -7,13 +7,12 @@
 [ext_resource type="Script" uid="uid://cf0j3doqjbjg1" path="res://classes/monitor.gd" id="3_83bxq"]
 [ext_resource type="Texture2D" uid="uid://bppd06rq20g2v" path="res://textures/vignette.png" id="3_vue6v"]
 [ext_resource type="Material" uid="uid://doiv1kwun8tp2" path="res://materials/blu_overlay_outline.tres" id="5_p4ga2"]
-[ext_resource type="PackedScene" uid="uid://7uhpa0s3tcjw" path="res://prefabs/mae.tscn" id="6_dhn8p"]
 [ext_resource type="Script" uid="uid://d0cmeqf4dldhj" path="res://classes/mae_transforms.gd" id="7_ps64c"]
-[ext_resource type="Material" uid="uid://dha5babulhacl" path="res://materials/mae_overlay_outline.tres" id="8_vivak"]
 [ext_resource type="Shader" uid="uid://btug8tewwc2nf" path="res://shaders/background_line.gdshader" id="10_1jucg"]
 [ext_resource type="Script" uid="uid://cg1crmgho3ekr" path="res://classes/hori_chat_box.gd" id="10_ywiu8"]
 [ext_resource type="Texture2D" uid="uid://dvehbcf6dbjjg" path="res://sprites/squiggly.png" id="11_lvam8"]
 [ext_resource type="PackedScene" uid="uid://qx5vwj0wuxg5" path="res://prefabs/hori_chat_bubble.tscn" id="11_ywiu8"]
+[ext_resource type="PackedScene" uid="uid://bwi3oqol37rt6" path="res://rigs/mae_rework/avatar_system/MaeAvatar.tscn" id="12_cjtjp"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_83bxq"]
 shading_mode = 0
@@ -1172,26 +1171,16 @@ speed_scale = 0.379
 libraries/ = SubResource("AnimationLibrary_gnw8a")
 speed_scale = 0.919
 
-[node name="MAE" parent="." unique_id=1828508563 instance=ExtResource("6_dhn8p")]
-transform = Transform3D(0.36074305, 0, -1.0719261, 0, 1.131, 0, 1.0719261, 0, 0.36074305, 1.556, 0.633, -2.634)
-visible = false
-current_pose = "standing"
+[node name="MAE" type="Node3D" parent="." unique_id=382535896]
+transform = Transform3D(-0.46708903, 0.08090902, -1.3618537, 0, 1.4394618, 0.0855198, 1.3642551, 0.027701357, -0.46626687, 1.36, 0.972, 3.301)
 
-[node name="NurbsPath_033" parent="MAE/ineedfoodandiwantfood_v29/metarig/Skeleton3D" parent_id_path=PackedInt32Array(1828508563, 1773768761, 1199014828) index="0" unique_id=1684557255]
-transform = Transform3D(0.8910375, -0.45381626, 0.010147223, -0.043056644, -0.10675, -0.99335307, 0.45188302, 0.8846781, -0.11465795, -0.06387166, -0.0027632993, 1.6025764)
-
-[node name="NECKLACE2" parent="MAE/ineedfoodandiwantfood_v29/metarig/Skeleton3D" parent_id_path=PackedInt32Array(1828508563, 1773768761, 1199014828) index="3" unique_id=1229512042]
-material_overlay = ExtResource("8_vivak")
-
-[node name="mesh_head" parent="MAE/ineedfoodandiwantfood_v29/metarig/Skeleton3D" parent_id_path=PackedInt32Array(1828508563, 1773768761, 1199014828) index="5" unique_id=802320664]
-"blend_shapes/Mouth Open" = 0.875
-blend_shapes/LookUp = 0.0
-blend_shapes/LookLeft = 1.0
-"blend_shapes/Eye Tilt" = 0.0
+[node name="MaeAvatar" parent="MAE" unique_id=854147485 instance=ExtResource("12_cjtjp")]
+transform = Transform3D(-0.74, 0, -6.4692856e-08, 0, 0.74, 0, 6.4692856e-08, 0, -0.74, 0, 0, 0)
+script = null
 
 [node name="MAE_TRANSFORMS" type="Node" parent="." unique_id=111244202]
 script = ExtResource("7_ps64c")
-transform_id = "sewer_sta11nding"
+transform_id = "sewer_sitting"
 mae_path = NodePath("../MAE")
 
 [node name="sewer_standing" type="Marker3D" parent="MAE_TRANSFORMS" unique_id=1755433244]
@@ -1208,5 +1197,3 @@ transform = Transform3D(-0.46708903, 0.08090902, -1.3618537, 0, 1.4394618, 0.085
 
 [editable path="sewer_room"]
 [editable path="BLU/BluBotTransit"]
-[editable path="MAE"]
-[editable path="MAE/ineedfoodandiwantfood_v29"]
