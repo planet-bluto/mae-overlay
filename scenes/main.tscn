@@ -43,3 +43,109 @@ offset_right = 175.0
 offset_bottom = 68.0
 text = "FPS:"
 label_settings = SubResource("LabelSettings_o5qli")
+
+[node name="ObjectCounter" type="Label" parent="." unique_id=1533542949]
+layout_mode = 0
+offset_left = 12.0
+offset_top = 47.0
+offset_right = 202.0
+offset_bottom = 111.0
+text = "ObjectCount:"
+label_settings = SubResource("LabelSettings_o5qli")
+
+[node name="Settings" type="Control" parent="." unique_id=1481339858]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="Settings" unique_id=901808005]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.73333335)
+
+[node name="MarginContainer" type="MarginContainer" parent="Settings" unique_id=159193367]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 200
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 200
+theme_override_constants/margin_bottom = 20
+
+[node name="Control" type="Control" parent="Settings/MarginContainer" unique_id=1761906458]
+layout_mode = 2
+
+[node name="TabContainer" type="TabContainer" parent="Settings/MarginContainer/Control" unique_id=1021921725]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+current_tab = 0
+
+[node name="Custom Redeems" type="Control" parent="Settings/MarginContainer/Control/TabContainer" unique_id=230320714]
+layout_mode = 2
+metadata/_tab_index = 0
+
+[node name="MarginContainer" type="MarginContainer" parent="Settings/MarginContainer/Control/TabContainer/Custom Redeems" unique_id=1710102057]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Settings/MarginContainer/Control/TabContainer/Custom Redeems/MarginContainer" unique_id=741878153]
+layout_mode = 2
+theme_override_constants/separation = 15
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Settings/MarginContainer/Control/TabContainer/Custom Redeems/MarginContainer/VBoxContainer" unique_id=1447907564]
+custom_minimum_size = Vector2(0, 64)
+layout_mode = 2
+theme_override_constants/separation = 23
+
+[node name="AddSoundRedeem" type="Button" parent="Settings/MarginContainer/Control/TabContainer/Custom Redeems/MarginContainer/VBoxContainer/HBoxContainer" unique_id=49503896]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Add Sound Redeem"
+
+[node name="AddGraffitiRedeem" type="Button" parent="Settings/MarginContainer/Control/TabContainer/Custom Redeems/MarginContainer/VBoxContainer/HBoxContainer" unique_id=593714128]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Add Graffiti Redeem"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="Settings/MarginContainer/Control/TabContainer/Custom Redeems/MarginContainer/VBoxContainer" unique_id=66670708]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="CustomRedeemContainer" type="VBoxContainer" parent="Settings/MarginContainer/Control/TabContainer/Custom Redeems/MarginContainer/VBoxContainer/ScrollContainer" unique_id=390399840]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 15
+
+[node name="CloseSettingsButton" type="Button" parent="Settings" unique_id=1231054682]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -93.0
+offset_top = 16.0
+offset_right = -23.0
+offset_bottom = 47.0
+grow_horizontal = 0
+text = "Close"

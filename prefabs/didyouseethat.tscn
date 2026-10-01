@@ -1,0 +1,127 @@
+[gd_scene format=3 uid="uid://vul8wklc30dc"]
+
+[ext_resource type="SpriteFrames" uid="uid://7of0o2faanjm" path="res://sprites/skeleton.gif" id="1_06a2y"]
+
+[sub_resource type="Animation" id="Animation_ryes4"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1944, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="Animation" id="Animation_jdbhj"]
+resource_name = "RUN"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.033333335, 0.06666667, 0.1, 0.13333334, 0.16666667, 0.2, 0.23333333, 0.26666668, 0.3, 0.33333334, 0.36666667, 0.4, 0.43333334, 0.46666667, 0.5, 0.53333336, 0.56666666, 0.6, 0.6333333, 0.6666667, 0.7, 0.73333335, 0.76666665, 0.8, 0.8333333, 0.8666667, 0.9, 0.93333334, 0.96666664, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1549.375, 540), Vector2(1549.323, 540), Vector2(1548.9592, 540), Vector2(1547.9719, 540), Vector2(1546.0493, 540), Vector2(1542.8795, 540), Vector2(1538.1508, 540), Vector2(1531.5513, 540), Vector2(1522.7694, 540), Vector2(1511.4932, 540), Vector2(1497.4109, 540), Vector2(1480.2108, 540), Vector2(1459.581, 540), Vector2(1435.21, 540), Vector2(1406.7856, 540), Vector2(1373.9962, 540), Vector2(1336.5302, 540), Vector2(1294.0754, 540), Vector2(1246.3206, 540), Vector2(1192.9534, 540), Vector2(1133.6624, 540), Vector2(1068.1357, 540), Vector2(996.0615, 540), Vector2(917.1282, 540), Vector2(831.0236, 540), Vector2(737.4364, 540), Vector2(636.0543, 540), Vector2(526.5662, 540), Vector2(408.65967, 540), Vector2(282.02332, 540), Vector2(146.345, 540)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.033333335, 0.06666667, 0.1, 0.13333334, 0.16666667, 0.2, 0.23333333, 0.26666668, 0.3, 0.33333334, 0.36666667, 0.4, 0.43333334, 0.46666667, 0.5, 0.53333336, 0.56666666, 0.6, 0.6333333, 0.6666667, 0.7, 0.73333335, 0.76666665, 0.8, 0.8333333, 0.8666667, 0.9, 0.93333334, 0.96666664, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 2, 2, 2, 3, 3, 4, 5, 6, 7, 7, 9, 10, 11, 12, 14, 15, 17, 19]
+}
+tracks/2/type = "method"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("..")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(1),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"queue_free"
+}]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_5r1b6"]
+_data = {
+&"RESET": SubResource("Animation_ryes4"),
+&"RUN": SubResource("Animation_jdbhj")
+}
+
+[sub_resource type="Shader" id="Shader_lvam8"]
+code = "shader_type canvas_item;
+
+uniform vec3 chroma_color: source_color = vec3(0, 0 ,0);
+uniform float chroma_sensitivity = 0.1;
+
+void vertex() {
+	// Called for every vertex the material is visible on.
+}
+
+void fragment() {
+	if (
+		abs(COLOR.r - chroma_color.r) < chroma_sensitivity &&
+		abs(COLOR.g - chroma_color.g) < chroma_sensitivity &&
+		abs(COLOR.b - chroma_color.b) < chroma_sensitivity
+	) {
+		COLOR.a = 0.0;
+	};
+}
+
+//void light() {
+//	// Called for every pixel for every light affecting the CanvasItem.
+//	// Uncomment to replace the default light processing function with this one.
+//}
+"
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ryes4"]
+shader = SubResource("Shader_lvam8")
+shader_parameter/chroma_color = Color(0.09803922, 0.105882354, 0.12941177, 1)
+shader_parameter/chroma_sensitivity = 0.08
+
+[node name="Control2" type="Control" unique_id=1128308026]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="didyouseethat" type="AnimationPlayer" parent="." unique_id=2044453772]
+root_node = NodePath("../SKELETON")
+libraries/ = SubResource("AnimationLibrary_5r1b6")
+autoplay = &"RUN"
+speed_scale = 0.8
+
+[node name="SKELETON" type="AnimatedSprite2D" parent="." unique_id=880302642]
+material = SubResource("ShaderMaterial_ryes4")
+position = Vector2(1944, 0)
+scale = Vector2(3.73, 3.73)
+sprite_frames = ExtResource("1_06a2y")
+animation = &"gif"

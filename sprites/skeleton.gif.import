@@ -1,0 +1,15 @@
+[remap]
+
+importer="import_gif_to_sprite_frames"
+type="SpriteFrames"
+uid="uid://7of0o2faanjm"
+path="res://.godot/imported/skeleton.gif-280aa396857f38092b383c8f33ca0d4a.tres"
+
+[deps]
+
+source_file="res://sprites/skeleton.gif"
+dest_files=["res://.godot/imported/skeleton.gif-280aa396857f38092b383c8f33ca0d4a.tres"]
+
+[params]
+
+frames_per_second=30

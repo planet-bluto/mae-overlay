@@ -29,6 +29,8 @@ Chat="*uid://f78frxd0rrkk"
 HTTP="*uid://crdu0owp41mdp"
 StorageController="*uid://dt2nn38m27riu"
 RedeemManager="*uid://bkiyy275wuslf"
+PopupManager="*uid://dd6fgb8k8lui5"
+GlobalSoundManager="*uid://7a1litnca781"
 
 [display]
 

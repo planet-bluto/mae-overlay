@@ -1,6 +1,8 @@
 extends Object
 class_name PersistJSON
 
+signal on_updated()
+
 var data: Dictionary = {} # Dude it's like a fucking Ref value Vue Typescript (I am brainrotted)
 var prev_hash = data.hash()
 
@@ -25,6 +27,7 @@ func _init(key: String, _defaults = {}):
 func _update():
 	prev_hash = data.hash()
 	print("Updating '%s'..." % json_key)
+	on_updated.emit()
 	
 	var file = FileAccess.open("user://%s.dat" % json_key, FileAccess.WRITE)
 	file.store_var(data, true)

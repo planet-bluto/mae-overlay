@@ -6,17 +6,23 @@ extends Node
 @onready var twitch_ids = PersistJSON.new("redeem_to_twitch_ids")
 
 func _ready() -> void:
-	Socket.on_connected.connect(_socket_connected)
+	Socket.on_connected.connect(_send_redeem_payload)
 	Socket.on("redeem_created", _redeem_created)
 	Socket.on("twitch_redeem", _handle_twitch_redeem)
+	
+	redeems.on_updated.connect(_send_redeem_payload)
 	
 	for redeem_id in BUILT_INS:
 		var redeem = BUILT_INS[redeem_id]
 		redeem.id = redeem_id
 	
-	redeems.data.assign(BUILT_INS)
+	var built_in_base = BUILT_INS.duplicate(true)
+	built_in_base.assign(redeems.data)
+	redeems.data = built_in_base
 
-func _handle_twitch_redeem(event: RedeemEvent):
+func _handle_twitch_redeem(event_dict: Dictionary):
+	var event = RedeemEvent.new(event_dict)
+	
 	var all_redeems = redeems.data.values()
 	var all_redeem_twitch_ids = all_redeems.map(func(redeem: Redeem): return redeem.twitch_id)
 	
@@ -27,7 +33,7 @@ func _handle_twitch_redeem(event: RedeemEvent):
 		
 		this_redeem.execute(event)
 
-func _socket_connected():
+func _send_redeem_payload():
 	Socket.send("redeem_payload", [redeems.data.values().map(func(redeem: Redeem): return redeem.toJSON())])
 
 func _redeem_created(redeem_id, twitch_id):

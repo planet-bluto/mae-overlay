@@ -12,4 +12,4 @@ func _init() -> void:
 	#
 	##meta = {}
 
-func execute(event): RedeemManager.emit(id, event)
+func execute(event): RedeemManager.emit(true_id, event)

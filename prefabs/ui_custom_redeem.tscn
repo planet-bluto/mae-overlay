@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://bsdqek6pp02v3"]
+
+[ext_resource type="Script" uid="uid://d2tlccpd21ijn" path="res://prefabs/ui_custom_redeem.gd" id="1_favbr"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_64x4g"]
+content_margin_left = 15.0
+content_margin_top = 15.0
+content_margin_right = 15.0
+content_margin_bottom = 15.0
+bg_color = Color(0.40784314, 0.13771015, 0.11324251, 0.6)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
+
+[node name="Panel" type="PanelContainer" unique_id=219307841]
+theme_override_styles/panel = SubResource("StyleBoxFlat_64x4g")
+script = ExtResource("1_favbr")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=173563490]
+layout_mode = 2
+
+[node name="Control" type="VBoxContainer" parent="HBoxContainer" unique_id=1082286721]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="RedeemNameLabel" type="Label" parent="HBoxContainer/Control" unique_id=2014306947]
+layout_mode = 2
+text = "Redeem Name"
+
+[node name="RedeemIDLabel" type="Label" parent="HBoxContainer/Control" unique_id=598078658]
+modulate = Color(1, 1, 1, 0.40392157)
+layout_mode = 2
+text = "Redeem ID"
+
+[node name="RedeemMetaLabel" type="Label" parent="HBoxContainer/Control" unique_id=374175325]
+modulate = Color(1, 1, 1, 0.40392157)
+layout_mode = 2
+text = "Redeem Meta"
+
+[node name="DeleteButton" type="Button" parent="HBoxContainer" unique_id=1997355233]
+layout_mode = 2
+text = "DELETE"

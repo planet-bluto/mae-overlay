@@ -1,9 +1,13 @@
 extends Node
 
+const skeleton_prefab = preload("res://prefabs/didyouseethat.tscn")
+
 func _ready() -> void:
 	print("twin")
 	Socket.onAny(_socket_event)
 	Socket.on_connected.connect(_get_windows)
+	
+	RedeemManager.on("noticing", _noticing)
 
 func _get_windows():
 	var windows = await Socket.sendWithAck("get_windows")
@@ -21,3 +25,7 @@ func _process(delta: float) -> void:
 	$CamRig/Cam.h_offset = cos(frame / 120.0) * 0.03
 	
 	frame += 1
+
+func _noticing(event: RedeemEvent):
+	var skeleton = skeleton_prefab.instantiate()
+	$RUNNERS.add_child(skeleton)

@@ -1,0 +1,89 @@
+[gd_scene format=3 uid="uid://dnnnad8cykcue"]
+
+[ext_resource type="Script" uid="uid://btkgm40nf5fxj" path="res://prefabs/popups/add_sound_redeem.gd" id="1_f1qag"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_f1qag"]
+
+[node name="PopupPanel" type="PopupPanel" unique_id=161739414]
+oversampling_override = 1.0
+title = "Add Sound Redeem"
+position = Vector2i(0, 36)
+size = Vector2i(640, 360)
+visible = true
+borderless = false
+script = ExtResource("1_f1qag")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=841235671]
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 636.0
+offset_bottom = 356.0
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=2111694655]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=2075140575]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/VBoxContainer" unique_id=355331128]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Name"
+
+[node name="NameInput" type="LineEdit" parent="MarginContainer/VBoxContainer/VBoxContainer" unique_id=800443096]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="VBoxContainer3" type="VBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=1987779325]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/VBoxContainer3" unique_id=1442108250]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Cost"
+
+[node name="CostInput" type="SpinBox" parent="MarginContainer/VBoxContainer/VBoxContainer3" unique_id=1389809861]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=1446889913]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer/VBoxContainer2" unique_id=717768289]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Path"
+
+[node name="ChooseFileButton" type="Button" parent="MarginContainer/VBoxContainer/VBoxContainer2" unique_id=1869903331]
+layout_mode = 2
+text = "Choose File"
+
+[node name="FileDialog" type="FileDialog" parent="MarginContainer/VBoxContainer/VBoxContainer2/ChooseFileButton" unique_id=859884898]
+title = "Open a File"
+file_mode = 0
+access = 2
+filters = PackedStringArray("*.wav,*.mp3,*.ogg;Sound Files")
+
+[node name="SelectedFiles" type="Label" parent="MarginContainer/VBoxContainer/VBoxContainer2" unique_id=1918430291]
+layout_mode = 2
+text = "SELECTED"
+
+[node name="HSeparator" type="HSeparator" parent="MarginContainer/VBoxContainer" unique_id=46262076]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/separator = SubResource("StyleBoxEmpty_f1qag")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=185025701]
+layout_mode = 2
+
+[node name="SubmitButton" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer" unique_id=1592110234]
+layout_mode = 2
+text = "Submit"
+
+[node name="CancelButton" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer" unique_id=499111453]
+layout_mode = 2
+text = "Cancel"

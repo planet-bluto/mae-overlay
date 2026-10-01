@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://7a1litnca781"]
+
+[ext_resource type="Script" uid="uid://ddvauwq8cetme" path="res://autoloads/global_sound_manager.gd" id="1_3j0j0"]
+
+[node name="GlobalSoundManager" type="Node" unique_id=224922994]
+script = ExtResource("1_3j0j0")
+
+[node name="did_you_see_that" type="AudioStreamPlayer" parent="." unique_id=62190403]
+max_polyphony = 20
