@@ -47,4 +47,4 @@ func _import(source_file, save_path, options, r_platform_variants, r_gen_files):
 			ResourceSaver.SaverFlags.FLAG_COMPRESS
 		)
 	push_error("failed to import %s" % source_file)
-	
+	return ERR_SCRIPT_FAILED
