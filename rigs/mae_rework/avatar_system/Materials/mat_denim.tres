@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://qslv4rl15wea"]
+
+[ext_resource type="Texture2D" uid="uid://bh30i6clawxix" path="res://avatar_system/Materials/tex_denim.png" id="1_8dm7f"]
+
+[resource]
+albedo_texture = ExtResource("1_8dm7f")

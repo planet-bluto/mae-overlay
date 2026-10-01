@@ -1,0 +1,8 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://b3qkkbyhc8ndr"]
+
+[ext_resource type="Shader" uid="uid://bht1t8lln54up" path="res://rigs/mae_rework/PixelCensor.gdshader" id="1_nda6y"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_nda6y")
+shader_parameter/pixelation = 0.01

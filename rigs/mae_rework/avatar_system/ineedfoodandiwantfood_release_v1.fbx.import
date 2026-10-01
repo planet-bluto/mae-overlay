@@ -1,0 +1,87 @@
+[remap]
+
+importer="scene"
+importer_version=1
+type="PackedScene"
+uid="uid://g4v3vs5c5ipp"
+path="res://.godot/imported/ineedfoodandiwantfood_release_v1.fbx-386e16d35dafde25bb31dc040aa5bb73.scn"
+
+[deps]
+
+source_file="res://rigs/mae_rework/avatar_system/ineedfoodandiwantfood_release_v1.fbx"
+dest_files=["res://.godot/imported/ineedfoodandiwantfood_release_v1.fbx-386e16d35dafde25bb31dc040aa5bb73.scn"]
+
+[params]
+
+nodes/root_type=""
+nodes/root_name=""
+nodes/root_script=null
+nodes/apply_root_scale=true
+nodes/root_scale=1.0
+nodes/import_as_skeleton_bones=false
+nodes/use_name_suffixes=true
+nodes/use_node_type_suffixes=true
+meshes/ensure_tangents=true
+meshes/generate_lods=true
+meshes/create_shadow_meshes=true
+meshes/light_baking=1
+meshes/lightmap_texel_size=0.2
+meshes/force_disable_compression=false
+skins/use_named_skins=true
+animation/import=true
+animation/fps=30
+animation/trimming=true
+animation/remove_immutable_tracks=true
+animation/import_rest_as_RESET=false
+import_script/path=""
+materials/extract=0
+materials/extract_format=0
+materials/extract_path=""
+_subresources={
+"materials": {
+"OH_Outline_Material": {
+"use_external/enabled": true,
+"use_external/fallback_path": "",
+"use_external/path": ""
+},
+"letsTakeALook": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://rigs/mae_rework/avatar_system/Materials/mat_LetsTakeALook.tres",
+"use_external/path": "uid://kcnreqicy5rv"
+},
+"pixel censor shader": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://pixelCensor.tres",
+"use_external/path": "uid://b4asjki8w41bx"
+},
+"tex_denim": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://rigs/mae_rework/avatar_system/Materials/mat_denim.tres",
+"use_external/path": "uid://qslv4rl15wea"
+},
+"tex_eye": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://rigs/mae_rework/avatar_system/Materials/mat_eye.tres",
+"use_external/path": "uid://cgewg5m35upjp"
+},
+"tex_mae": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://rigs/mae_rework/avatar_system/Materials/mat_mae.tres",
+"use_external/path": "uid://d0colglujyouu"
+},
+"tex_organs": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://rigs/mae_rework/avatar_system/Materials/mat_organs.tres",
+"use_external/path": "uid://dqlq26fdnydna"
+},
+"tex_shirt": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://rigs/mae_rework/avatar_system/Materials/mat_shirt.tres",
+"use_external/path": "uid://brvm1wuifc132"
+}
+}
+}
+fbx/importer=0
+fbx/allow_geometry_helper_nodes=false
+fbx/embedded_image_handling=1
+fbx/naming_version=2

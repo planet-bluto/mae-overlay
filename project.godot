@@ -31,6 +31,7 @@ StorageController="*uid://dt2nn38m27riu"
 RedeemManager="*uid://bkiyy275wuslf"
 PopupManager="*uid://dd6fgb8k8lui5"
 GlobalSoundManager="*uid://7a1litnca781"
+VmcPlugin="*uid://hqmhlp0p4arm"
 
 [display]
 
@@ -41,7 +42,7 @@ window/size/window_height_override=720
 
 [editor_plugins]
 
-enabled=PackedStringArray("res://addons/magick_dumps/plugin.cfg")
+enabled=PackedStringArray("res://addons/godot_vmc_tracker/plugin.cfg", "res://addons/magick_dumps/plugin.cfg", "res://addons/vrm/plugin.cfg")
 
 [global_group]
 

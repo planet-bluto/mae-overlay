@@ -1,0 +1,590 @@
+[gd_scene format=3 uid="uid://bwi3oqol37rt6"]
+
+[ext_resource type="PackedScene" uid="uid://04vwhx462u2q" path="res://rigs/mae_rework/avatar_system/ineedfoodandiwantfood_v1.vrm" id="1_oholv"]
+[ext_resource type="Script" uid="uid://bxohesocibf8b" path="res://rigs/mae_rework/avatar_system/FreeCamHandler.gd" id="1_w5ehh"]
+[ext_resource type="Script" uid="uid://bto44goschblj" path="res://addons/vrm/vrm_spring_bone.gd" id="2_w5ehh"]
+[ext_resource type="Script" uid="uid://dvnpt0a3u34l1" path="res://addons/vrm/vrm_collider_group.gd" id="3_j37n7"]
+[ext_resource type="Script" uid="uid://co0eyxq8kd4i5" path="res://addons/godot_vmc_tracker/vmc_face_animation.gd" id="4_23ew8"]
+
+[sub_resource type="Resource" id="Resource_1m8uo"]
+resource_name = "HAIR"
+script = ExtResource("2_w5ehh")
+comment = "HAIR"
+joint_nodes = PackedStringArray("EAR_02.L", "EAR_03.L", "")
+stiffness_scale = 1.5
+drag_force_scale = 0.4
+hit_radius_scale = 0.02
+gravity_scale = 0.0
+
+[sub_resource type="Resource" id="Resource_qo7s5"]
+resource_name = "HAIR"
+script = ExtResource("2_w5ehh")
+comment = "HAIR"
+joint_nodes = PackedStringArray("EAR_02.R", "EAR_03.R", "")
+stiffness_scale = 1.5
+drag_force_scale = 0.4
+hit_radius_scale = 0.02
+gravity_scale = 0.0
+
+[sub_resource type="Resource" id="Resource_2myak"]
+resource_name = "HAIR"
+script = ExtResource("2_w5ehh")
+comment = "HAIR"
+joint_nodes = PackedStringArray("HAIR_A_BASE", "HAIR_AA_01", "HAIR_AA_02", "")
+stiffness_scale = 1.5
+drag_force_scale = 0.4
+hit_radius_scale = 0.02
+gravity_scale = 0.0
+
+[sub_resource type="Resource" id="Resource_xenfn"]
+resource_name = "HAIR"
+script = ExtResource("2_w5ehh")
+comment = "HAIR"
+joint_nodes = PackedStringArray("HAIR_AB_01", "HAIR_AB_02", "")
+stiffness_scale = 1.5
+drag_force_scale = 0.4
+hit_radius_scale = 0.02
+gravity_scale = 0.0
+
+[sub_resource type="Resource" id="Resource_5qnlh"]
+resource_name = "HAIR"
+script = ExtResource("2_w5ehh")
+comment = "HAIR"
+joint_nodes = PackedStringArray("HAIR_B_01", "HAIR_B_02", "HAIR_B_03", "")
+stiffness_scale = 1.5
+drag_force_scale = 0.4
+hit_radius_scale = 0.02
+gravity_scale = 0.0
+
+[sub_resource type="Resource" id="Resource_xnoap"]
+resource_name = "HAIR"
+script = ExtResource("2_w5ehh")
+comment = "HAIR"
+joint_nodes = PackedStringArray("HAIR_BACK_A_01.L", "HAIR_BACK_A_02.L", "HAIR_BACK_A_03.L", "HAIR_BACK_A_04.L", "")
+stiffness_scale = 1.5
+drag_force_scale = 0.4
+hit_radius_scale = 0.02
+gravity_scale = 0.0
+
+[sub_resource type="Resource" id="Resource_ojsde"]
+resource_name = "HAIR"
+script = ExtResource("2_w5ehh")
+comment = "HAIR"
+joint_nodes = PackedStringArray("HAIR_BACK_A_01.R", "HAIR_BACK_A_02.R", "HAIR_BACK_A_03.R", "HAIR_BACK_A_04.R", "")
+stiffness_scale = 1.5
+drag_force_scale = 0.4
+hit_radius_scale = 0.02
+gravity_scale = 0.0
+
+[sub_resource type="Resource" id="Resource_y5cbp"]
+resource_name = "HAIR"
+script = ExtResource("2_w5ehh")
+comment = "HAIR"
+joint_nodes = PackedStringArray("HAIR_BACK_B_01.L", "HAIR_BACK_B_02.L", "HAIR_BACK_B_03.L", "HAIR_BACK_B_04.L", "")
+stiffness_scale = 1.5
+drag_force_scale = 0.4
+hit_radius_scale = 0.02
+gravity_scale = 0.0
+
+[sub_resource type="Resource" id="Resource_jg6pa"]
+resource_name = "HAIR"
+script = ExtResource("2_w5ehh")
+comment = "HAIR"
+joint_nodes = PackedStringArray("HAIR_BACK_B_01.R", "HAIR_BACK_B_02.R", "HAIR_BACK_B_03.R", "HAIR_BACK_B_04.R", "")
+stiffness_scale = 1.5
+drag_force_scale = 0.4
+hit_radius_scale = 0.02
+gravity_scale = 0.0
+
+[sub_resource type="Resource" id="Resource_gvbop"]
+resource_name = "HAIR"
+script = ExtResource("2_w5ehh")
+comment = "HAIR"
+joint_nodes = PackedStringArray("HAIR_C_01", "HAIR_C_02", "")
+stiffness_scale = 1.5
+drag_force_scale = 0.4
+hit_radius_scale = 0.02
+gravity_scale = 0.0
+
+[sub_resource type="Resource" id="Resource_nys61"]
+resource_name = "HAIR"
+script = ExtResource("2_w5ehh")
+comment = "HAIR"
+joint_nodes = PackedStringArray("HAIR_D_01", "HAIR_D_02", "")
+stiffness_scale = 1.5
+drag_force_scale = 0.4
+hit_radius_scale = 0.02
+gravity_scale = 0.0
+
+[sub_resource type="Resource" id="Resource_pfq3b"]
+resource_name = "HAIR"
+script = ExtResource("2_w5ehh")
+comment = "HAIR"
+joint_nodes = PackedStringArray("HAIR_E_01", "HAIR_E_02", "")
+stiffness_scale = 1.5
+drag_force_scale = 0.4
+hit_radius_scale = 0.02
+gravity_scale = 0.0
+
+[sub_resource type="Resource" id="Resource_l0enk"]
+resource_name = "HAIR"
+script = ExtResource("2_w5ehh")
+comment = "HAIR"
+joint_nodes = PackedStringArray("HAIR_F_01", "HAIR_F_02", "HAIR_F_03", "")
+stiffness_scale = 1.5
+drag_force_scale = 0.4
+hit_radius_scale = 0.02
+gravity_scale = 0.0
+
+[sub_resource type="Resource" id="Resource_2hqj1"]
+resource_name = "HAIR"
+script = ExtResource("2_w5ehh")
+comment = "HAIR"
+joint_nodes = PackedStringArray("HAIR_SIDE_A_01.L", "HAIR_SIDE_A_02.L", "HAIR_SIDE_A_03.L", "")
+stiffness_scale = 1.5
+drag_force_scale = 0.4
+hit_radius_scale = 0.02
+gravity_scale = 0.0
+
+[sub_resource type="Resource" id="Resource_fwnnh"]
+resource_name = "HAIR"
+script = ExtResource("2_w5ehh")
+comment = "HAIR"
+joint_nodes = PackedStringArray("HAIR_SIDE_A_01.R", "HAIR_SIDE_A_02.R", "HAIR_SIDE_A_03.R", "")
+stiffness_scale = 1.5
+drag_force_scale = 0.4
+hit_radius_scale = 0.02
+gravity_scale = 0.0
+
+[sub_resource type="Resource" id="Resource_cokw2"]
+resource_name = "HAIR"
+script = ExtResource("2_w5ehh")
+comment = "HAIR"
+joint_nodes = PackedStringArray("HAIR_SIDE_B_01.L", "HAIR_SIDE_B_02.L", "")
+stiffness_scale = 1.5
+drag_force_scale = 0.4
+hit_radius_scale = 0.02
+gravity_scale = 0.0
+
+[sub_resource type="Resource" id="Resource_cq7i1"]
+resource_name = "HAIR"
+script = ExtResource("2_w5ehh")
+comment = "HAIR"
+joint_nodes = PackedStringArray("HAIR_SIDE_B_01.R", "HAIR_SIDE_B_02.R", "")
+stiffness_scale = 1.5
+drag_force_scale = 0.4
+hit_radius_scale = 0.02
+gravity_scale = 0.0
+
+[sub_resource type="Resource" id="Resource_5n8fp"]
+resource_name = "HAIR"
+script = ExtResource("2_w5ehh")
+comment = "HAIR"
+joint_nodes = PackedStringArray("HAIR_SIDE_C_01.L", "HAIR_SIDE_C_02.L", "HAIR_SIDE_C_03.L", "")
+stiffness_scale = 1.5
+drag_force_scale = 0.4
+hit_radius_scale = 0.02
+gravity_scale = 0.0
+
+[sub_resource type="Resource" id="Resource_w5vbk"]
+resource_name = "HAIR"
+script = ExtResource("2_w5ehh")
+comment = "HAIR"
+joint_nodes = PackedStringArray("HAIR_SIDE_C_01.R", "HAIR_SIDE_C_02.R", "HAIR_SIDE_C_03.R", "")
+stiffness_scale = 1.5
+drag_force_scale = 0.4
+hit_radius_scale = 0.02
+gravity_scale = 0.0
+
+[sub_resource type="Resource" id="Resource_2kk0u"]
+resource_name = "HAIR"
+script = ExtResource("2_w5ehh")
+comment = "HAIR"
+joint_nodes = PackedStringArray("HAIR_STRAY_A_01", "")
+stiffness_scale = 1.5
+drag_force_scale = 0.4
+hit_radius_scale = 0.02
+gravity_scale = 0.0
+
+[sub_resource type="Resource" id="Resource_lbrjn"]
+resource_name = "HAIR"
+script = ExtResource("2_w5ehh")
+comment = "HAIR"
+joint_nodes = PackedStringArray("HAIR_STRAY_B_01", "HAIR_STRAY_B_02", "")
+stiffness_scale = 1.5
+drag_force_scale = 0.4
+hit_radius_scale = 0.02
+gravity_scale = 0.0
+
+[sub_resource type="Resource" id="Resource_kkc3y"]
+resource_name = "HAIR"
+script = ExtResource("2_w5ehh")
+comment = "HAIR"
+joint_nodes = PackedStringArray("HAIR_STRAY_C_01", "HAIR_STRAY_C_02", "")
+stiffness_scale = 1.5
+drag_force_scale = 0.4
+hit_radius_scale = 0.02
+gravity_scale = 0.0
+
+[sub_resource type="Resource" id="Resource_m1411"]
+resource_name = "HAIR"
+script = ExtResource("2_w5ehh")
+comment = "HAIR"
+joint_nodes = PackedStringArray("HAIR_STRAY_D_01", "HAIR_STRAY_D_02", "")
+stiffness_scale = 1.5
+drag_force_scale = 0.4
+hit_radius_scale = 0.02
+gravity_scale = 0.0
+
+[sub_resource type="Resource" id="Resource_244or"]
+resource_name = "HAIR"
+script = ExtResource("2_w5ehh")
+comment = "HAIR"
+joint_nodes = PackedStringArray("HAIR_TIP_A_01", "HAIR_TIP_A_02", "")
+stiffness_scale = 1.5
+drag_force_scale = 0.4
+hit_radius_scale = 0.02
+gravity_scale = 0.0
+
+[sub_resource type="Resource" id="Resource_8vdlm"]
+resource_name = "HAIR"
+script = ExtResource("2_w5ehh")
+comment = "HAIR"
+joint_nodes = PackedStringArray("PONY_BASE", "PONY_A_01", "PONY_A_02", "PONY_A_03", "")
+stiffness_scale = 1.5
+drag_force_scale = 0.4
+hit_radius_scale = 0.02
+gravity_scale = 0.0
+
+[sub_resource type="Resource" id="Resource_bo646"]
+resource_name = "HAIR"
+script = ExtResource("2_w5ehh")
+comment = "HAIR"
+joint_nodes = PackedStringArray("PONY_B_01", "PONY_B_02", "PONY_B_03", "PONY_B_04", "")
+stiffness_scale = 1.5
+drag_force_scale = 0.4
+hit_radius_scale = 0.02
+gravity_scale = 0.0
+
+[sub_resource type="Resource" id="Resource_aryhd"]
+resource_name = "HAIR"
+script = ExtResource("2_w5ehh")
+comment = "HAIR"
+joint_nodes = PackedStringArray("PONY_C_01", "PONY_C_02", "PONY_C_03", "")
+stiffness_scale = 1.5
+drag_force_scale = 0.4
+hit_radius_scale = 0.02
+gravity_scale = 0.0
+
+[sub_resource type="Resource" id="Resource_mupv2"]
+resource_name = "HAIR"
+script = ExtResource("2_w5ehh")
+comment = "HAIR"
+joint_nodes = PackedStringArray("PONY_D_01", "PONY_D_02", "PONY_D_03", "PONY_D_04", "")
+stiffness_scale = 1.5
+drag_force_scale = 0.4
+hit_radius_scale = 0.02
+gravity_scale = 0.0
+
+[sub_resource type="Resource" id="Resource_6mcl5"]
+resource_name = "HAIR"
+script = ExtResource("2_w5ehh")
+comment = "HAIR"
+joint_nodes = PackedStringArray("PONY_E_01", "PONY_E_02", "PONY_E_03", "PONY_E_04", "")
+stiffness_scale = 1.5
+drag_force_scale = 0.4
+hit_radius_scale = 0.02
+gravity_scale = 0.0
+
+[sub_resource type="Resource" id="Resource_grqmc"]
+resource_name = "EXTRA"
+script = ExtResource("2_w5ehh")
+comment = "EXTRA"
+joint_nodes = PackedStringArray("HAIR_PIN_A", "")
+drag_force_scale = 0.4
+hit_radius_scale = 0.02
+gravity_scale = 0.0
+
+[sub_resource type="Resource" id="Resource_822c4"]
+resource_name = "EXTRA"
+script = ExtResource("2_w5ehh")
+comment = "EXTRA"
+joint_nodes = PackedStringArray("HAIR_PIN_B", "")
+drag_force_scale = 0.4
+hit_radius_scale = 0.02
+gravity_scale = 0.0
+
+[sub_resource type="Resource" id="Resource_6u604"]
+resource_name = "EXTRA"
+script = ExtResource("2_w5ehh")
+comment = "EXTRA"
+joint_nodes = PackedStringArray("NECKLACE", "")
+drag_force_scale = 0.4
+hit_radius_scale = 0.02
+gravity_scale = 0.0
+
+[sub_resource type="Resource" id="Resource_8ilne"]
+resource_name = "TAIL & INTESTINE"
+script = ExtResource("2_w5ehh")
+comment = "TAIL & INTESTINE"
+joint_nodes = PackedStringArray("TAIL_01", "TAIL_02", "TAIL_03", "TAIL_04", "TAIL_05", "")
+stiffness_scale = 0.5
+drag_force_scale = 0.15
+hit_radius_scale = 0.02
+gravity_scale = 0.0
+
+[sub_resource type="Resource" id="Resource_gxvr6"]
+resource_name = "TAIL & INTESTINE"
+script = ExtResource("2_w5ehh")
+comment = "TAIL & INTESTINE"
+joint_nodes = PackedStringArray("INTESTINE_01", "INTESTINE_02", "INTESTINE_03", "")
+stiffness_scale = 0.5
+drag_force_scale = 0.15
+hit_radius_scale = 0.02
+gravity_scale = 0.0
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_w5ehh"]
+animation = &"RESET"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_j37n7"]
+animation = &"aa"
+
+[sub_resource type="AnimationNodeAdd2" id="AnimationNodeAdd2_6h7mu"]
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_povht"]
+animation = &"angry"
+
+[sub_resource type="AnimationNodeAdd2" id="AnimationNodeAdd2_mm5yl"]
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_qijn6"]
+animation = &"blink"
+
+[sub_resource type="AnimationNodeAdd2" id="AnimationNodeAdd2_1wxtb"]
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_lkkvu"]
+animation = &"blinkLeft"
+
+[sub_resource type="AnimationNodeAdd2" id="AnimationNodeAdd2_7pri2"]
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_4fxiv"]
+animation = &"blinkRight"
+
+[sub_resource type="AnimationNodeAdd2" id="AnimationNodeAdd2_1isq2"]
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_ja2rt"]
+animation = &"ee"
+
+[sub_resource type="AnimationNodeAdd2" id="AnimationNodeAdd2_j1p1v"]
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_2mavl"]
+animation = &"happy"
+
+[sub_resource type="AnimationNodeAdd2" id="AnimationNodeAdd2_8bklh"]
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_aec3a"]
+animation = &"ih"
+
+[sub_resource type="AnimationNodeAdd2" id="AnimationNodeAdd2_wiuf5"]
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_qy4cd"]
+animation = &"lookDown"
+
+[sub_resource type="AnimationNodeAdd2" id="AnimationNodeAdd2_c7ro1"]
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_rvy7o"]
+animation = &"lookDownRaw"
+
+[sub_resource type="AnimationNodeAdd2" id="AnimationNodeAdd2_ipwpx"]
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_vvue8"]
+animation = &"lookLeft"
+
+[sub_resource type="AnimationNodeAdd2" id="AnimationNodeAdd2_x0xhs"]
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_7s1kp"]
+animation = &"lookLeftRaw"
+
+[sub_resource type="AnimationNodeAdd2" id="AnimationNodeAdd2_hwsh3"]
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_omv74"]
+animation = &"lookRight"
+
+[sub_resource type="AnimationNodeAdd2" id="AnimationNodeAdd2_4kebq"]
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_dqldq"]
+animation = &"lookRightRaw"
+
+[sub_resource type="AnimationNodeAdd2" id="AnimationNodeAdd2_ny31e"]
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_chiwr"]
+animation = &"lookUp"
+
+[sub_resource type="AnimationNodeAdd2" id="AnimationNodeAdd2_ownad"]
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_evre2"]
+animation = &"lookUpRaw"
+
+[sub_resource type="AnimationNodeAdd2" id="AnimationNodeAdd2_4p76n"]
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_bjwg1"]
+animation = &"neutral"
+
+[sub_resource type="AnimationNodeAdd2" id="AnimationNodeAdd2_2a5lr"]
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_qjkdk"]
+animation = &"oh"
+
+[sub_resource type="AnimationNodeAdd2" id="AnimationNodeAdd2_kwn2x"]
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_0l826"]
+animation = &"ou"
+
+[sub_resource type="AnimationNodeAdd2" id="AnimationNodeAdd2_25hqc"]
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_oitet"]
+animation = &"relaxed"
+
+[sub_resource type="AnimationNodeAdd2" id="AnimationNodeAdd2_hmda3"]
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_0d3h5"]
+animation = &"sad"
+
+[sub_resource type="AnimationNodeAdd2" id="AnimationNodeAdd2_n1j3k"]
+
+[sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_cmvwy"]
+nodes/output/position = Vector2(8800, 0)
+nodes/RESET/node = SubResource("AnimationNodeAnimation_w5ehh")
+nodes/RESET/position = Vector2(0, 0)
+"nodes/aa Animation/node" = SubResource("AnimationNodeAnimation_j37n7")
+"nodes/aa Animation/position" = Vector2(0, 400)
+nodes/aa/node = SubResource("AnimationNodeAdd2_6h7mu")
+nodes/aa/position = Vector2(400, 0)
+"nodes/angry Animation/node" = SubResource("AnimationNodeAnimation_povht")
+"nodes/angry Animation/position" = Vector2(400, 400)
+nodes/angry/node = SubResource("AnimationNodeAdd2_mm5yl")
+nodes/angry/position = Vector2(800, 0)
+"nodes/blink Animation/node" = SubResource("AnimationNodeAnimation_qijn6")
+"nodes/blink Animation/position" = Vector2(800, 400)
+nodes/blink/node = SubResource("AnimationNodeAdd2_1wxtb")
+nodes/blink/position = Vector2(1200, 0)
+"nodes/blinkLeft Animation/node" = SubResource("AnimationNodeAnimation_lkkvu")
+"nodes/blinkLeft Animation/position" = Vector2(1200, 400)
+nodes/blinkLeft/node = SubResource("AnimationNodeAdd2_7pri2")
+nodes/blinkLeft/position = Vector2(1600, 0)
+"nodes/blinkRight Animation/node" = SubResource("AnimationNodeAnimation_4fxiv")
+"nodes/blinkRight Animation/position" = Vector2(1600, 400)
+nodes/blinkRight/node = SubResource("AnimationNodeAdd2_1isq2")
+nodes/blinkRight/position = Vector2(2000, 0)
+"nodes/ee Animation/node" = SubResource("AnimationNodeAnimation_ja2rt")
+"nodes/ee Animation/position" = Vector2(2000, 400)
+nodes/ee/node = SubResource("AnimationNodeAdd2_j1p1v")
+nodes/ee/position = Vector2(2400, 0)
+"nodes/happy Animation/node" = SubResource("AnimationNodeAnimation_2mavl")
+"nodes/happy Animation/position" = Vector2(2400, 400)
+nodes/happy/node = SubResource("AnimationNodeAdd2_8bklh")
+nodes/happy/position = Vector2(2800, 0)
+"nodes/ih Animation/node" = SubResource("AnimationNodeAnimation_aec3a")
+"nodes/ih Animation/position" = Vector2(2800, 400)
+nodes/ih/node = SubResource("AnimationNodeAdd2_wiuf5")
+nodes/ih/position = Vector2(3200, 0)
+"nodes/lookDown Animation/node" = SubResource("AnimationNodeAnimation_qy4cd")
+"nodes/lookDown Animation/position" = Vector2(3200, 400)
+nodes/lookDown/node = SubResource("AnimationNodeAdd2_c7ro1")
+nodes/lookDown/position = Vector2(3600, 0)
+"nodes/lookDownRaw Animation/node" = SubResource("AnimationNodeAnimation_rvy7o")
+"nodes/lookDownRaw Animation/position" = Vector2(3600, 400)
+nodes/lookDownRaw/node = SubResource("AnimationNodeAdd2_ipwpx")
+nodes/lookDownRaw/position = Vector2(4000, 0)
+"nodes/lookLeft Animation/node" = SubResource("AnimationNodeAnimation_vvue8")
+"nodes/lookLeft Animation/position" = Vector2(4000, 400)
+nodes/lookLeft/node = SubResource("AnimationNodeAdd2_x0xhs")
+nodes/lookLeft/position = Vector2(4400, 0)
+"nodes/lookLeftRaw Animation/node" = SubResource("AnimationNodeAnimation_7s1kp")
+"nodes/lookLeftRaw Animation/position" = Vector2(4400, 400)
+nodes/lookLeftRaw/node = SubResource("AnimationNodeAdd2_hwsh3")
+nodes/lookLeftRaw/position = Vector2(4800, 0)
+"nodes/lookRight Animation/node" = SubResource("AnimationNodeAnimation_omv74")
+"nodes/lookRight Animation/position" = Vector2(4800, 400)
+nodes/lookRight/node = SubResource("AnimationNodeAdd2_4kebq")
+nodes/lookRight/position = Vector2(5200, 0)
+"nodes/lookRightRaw Animation/node" = SubResource("AnimationNodeAnimation_dqldq")
+"nodes/lookRightRaw Animation/position" = Vector2(5200, 400)
+nodes/lookRightRaw/node = SubResource("AnimationNodeAdd2_ny31e")
+nodes/lookRightRaw/position = Vector2(5600, 0)
+"nodes/lookUp Animation/node" = SubResource("AnimationNodeAnimation_chiwr")
+"nodes/lookUp Animation/position" = Vector2(5600, 400)
+nodes/lookUp/node = SubResource("AnimationNodeAdd2_ownad")
+nodes/lookUp/position = Vector2(6000, 0)
+"nodes/lookUpRaw Animation/node" = SubResource("AnimationNodeAnimation_evre2")
+"nodes/lookUpRaw Animation/position" = Vector2(6000, 400)
+nodes/lookUpRaw/node = SubResource("AnimationNodeAdd2_4p76n")
+nodes/lookUpRaw/position = Vector2(6400, 0)
+"nodes/neutral Animation/node" = SubResource("AnimationNodeAnimation_bjwg1")
+"nodes/neutral Animation/position" = Vector2(6400, 400)
+nodes/neutral/node = SubResource("AnimationNodeAdd2_2a5lr")
+nodes/neutral/position = Vector2(6800, 0)
+"nodes/oh Animation/node" = SubResource("AnimationNodeAnimation_qjkdk")
+"nodes/oh Animation/position" = Vector2(6800, 400)
+nodes/oh/node = SubResource("AnimationNodeAdd2_kwn2x")
+nodes/oh/position = Vector2(7200, 0)
+"nodes/ou Animation/node" = SubResource("AnimationNodeAnimation_0l826")
+"nodes/ou Animation/position" = Vector2(7200, 400)
+nodes/ou/node = SubResource("AnimationNodeAdd2_25hqc")
+nodes/ou/position = Vector2(7600, 0)
+"nodes/relaxed Animation/node" = SubResource("AnimationNodeAnimation_oitet")
+"nodes/relaxed Animation/position" = Vector2(7600, 400)
+nodes/relaxed/node = SubResource("AnimationNodeAdd2_hmda3")
+nodes/relaxed/position = Vector2(8000, 0)
+"nodes/sad Animation/node" = SubResource("AnimationNodeAnimation_0d3h5")
+"nodes/sad Animation/position" = Vector2(8000, 400)
+nodes/sad/node = SubResource("AnimationNodeAdd2_n1j3k")
+nodes/sad/position = Vector2(8400, 0)
+node_connections = [&"output", 0, &"sad", &"aa", 0, &"RESET", &"aa", 1, &"aa Animation", &"angry", 0, &"aa", &"angry", 1, &"angry Animation", &"blink", 0, &"angry", &"blink", 1, &"blink Animation", &"blinkLeft", 0, &"blink", &"blinkLeft", 1, &"blinkLeft Animation", &"blinkRight", 0, &"blinkLeft", &"blinkRight", 1, &"blinkRight Animation", &"ee", 0, &"blinkRight", &"ee", 1, &"ee Animation", &"happy", 0, &"ee", &"happy", 1, &"happy Animation", &"ih", 0, &"happy", &"ih", 1, &"ih Animation", &"lookDown", 0, &"ih", &"lookDown", 1, &"lookDown Animation", &"lookDownRaw", 0, &"lookDown", &"lookDownRaw", 1, &"lookDownRaw Animation", &"lookLeft", 0, &"lookDownRaw", &"lookLeft", 1, &"lookLeft Animation", &"lookLeftRaw", 0, &"lookLeft", &"lookLeftRaw", 1, &"lookLeftRaw Animation", &"lookRight", 0, &"lookLeftRaw", &"lookRight", 1, &"lookRight Animation", &"lookRightRaw", 0, &"lookRight", &"lookRightRaw", 1, &"lookRightRaw Animation", &"lookUp", 0, &"lookRightRaw", &"lookUp", 1, &"lookUp Animation", &"lookUpRaw", 0, &"lookUp", &"lookUpRaw", 1, &"lookUpRaw Animation", &"neutral", 0, &"lookUpRaw", &"neutral", 1, &"neutral Animation", &"oh", 0, &"neutral", &"oh", 1, &"oh Animation", &"ou", 0, &"oh", &"ou", 1, &"ou Animation", &"relaxed", 0, &"ou", &"relaxed", 1, &"relaxed Animation", &"sad", 0, &"relaxed", &"sad", 1, &"sad Animation"]
+
+[node name="MaeAvatar" type="Node3D" unique_id=854147485]
+script = ExtResource("1_w5ehh")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=2117881680]
+unique_name_in_owner = true
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 1.0187236, -4.386469)
+current = true
+fov = 32.6
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1484471524]
+transform = Transform3D(1, 0, 0, 0, 0.25881907, 0.9659258, 0, -0.9659258, 0.25881907, 1.4243329, 1, 1.7845969)
+
+[node name="ineedfoodandiwantfood_v1" parent="." unique_id=1851052798 instance=ExtResource("1_oholv")]
+spring_bones = Array[ExtResource("2_w5ehh")]([SubResource("Resource_1m8uo"), SubResource("Resource_qo7s5"), SubResource("Resource_2myak"), SubResource("Resource_xenfn"), SubResource("Resource_5qnlh"), SubResource("Resource_xnoap"), SubResource("Resource_ojsde"), SubResource("Resource_y5cbp"), SubResource("Resource_jg6pa"), SubResource("Resource_gvbop"), SubResource("Resource_nys61"), SubResource("Resource_pfq3b"), SubResource("Resource_l0enk"), SubResource("Resource_2hqj1"), SubResource("Resource_fwnnh"), SubResource("Resource_cokw2"), SubResource("Resource_cq7i1"), SubResource("Resource_5n8fp"), SubResource("Resource_w5vbk"), SubResource("Resource_2kk0u"), SubResource("Resource_lbrjn"), SubResource("Resource_kkc3y"), SubResource("Resource_m1411"), SubResource("Resource_244or"), SubResource("Resource_8vdlm"), SubResource("Resource_bo646"), SubResource("Resource_aryhd"), SubResource("Resource_mupv2"), SubResource("Resource_6mcl5"), SubResource("Resource_grqmc"), SubResource("Resource_822c4"), SubResource("Resource_6u604"), SubResource("Resource_8ilne"), SubResource("Resource_gxvr6")])
+
+[node name="XRBodyModifier3D" type="XRBodyModifier3D" parent="ineedfoodandiwantfood_v1/metarig/GeneralSkeleton" parent_id_path=PackedInt32Array(1851052798, 689126892) index="1" unique_id=2019629603]
+body_tracker = &"/vmc/body_tracker"
+
+[node name="VmcFaceAnimation" type="AnimationTree" parent="." unique_id=53925968]
+root_node = NodePath("../ineedfoodandiwantfood_v1")
+tree_root = SubResource("AnimationNodeBlendTree_cmvwy")
+anim_player = NodePath("../ineedfoodandiwantfood_v1/AnimationPlayer")
+parameters/aa/add_amount = 0.0
+parameters/angry/add_amount = 0.0
+parameters/blink/add_amount = 0.0
+parameters/blinkLeft/add_amount = 0.0
+parameters/blinkRight/add_amount = 0.0
+parameters/ee/add_amount = 0.0
+parameters/happy/add_amount = 0.0
+parameters/ih/add_amount = 0.0
+parameters/lookDown/add_amount = 0.0
+parameters/lookDownRaw/add_amount = 0.0
+parameters/lookLeft/add_amount = 0.0
+parameters/lookLeftRaw/add_amount = 0.0
+parameters/lookRight/add_amount = 0.0
+parameters/lookRightRaw/add_amount = 0.0
+parameters/lookUp/add_amount = 0.0
+parameters/lookUpRaw/add_amount = 0.0
+parameters/neutral/add_amount = 0.0
+parameters/oh/add_amount = 0.0
+parameters/ou/add_amount = 0.0
+parameters/relaxed/add_amount = 0.0
+parameters/sad/add_amount = 0.0
+script = ExtResource("4_23ew8")
+metadata/_custom_type_script = "uid://co0eyxq8kd4i5"
+
+[editable path="ineedfoodandiwantfood_v1"]

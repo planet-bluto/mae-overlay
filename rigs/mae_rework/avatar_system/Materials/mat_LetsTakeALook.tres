@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://kcnreqicy5rv"]
+
+[ext_resource type="Texture2D" uid="uid://bundwk58vnvg8" path="res://avatar_system/Materials/letsTakeALook.png" id="1_21nmv"]
+
+[resource]
+transparency = 1
+albedo_texture = ExtResource("1_21nmv")

@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cgewg5m35upjp"]
+
+[ext_resource type="Texture2D" uid="uid://6re8u3fl8jjh" path="res://avatar_system/Materials/tex_eye.png" id="1_5218y"]
+
+[resource]
+transparency = 1
+albedo_texture = ExtResource("1_5218y")
