@@ -834,58 +834,60 @@ offset_left = 24.0
 offset_top = 55.9
 offset_right = 24.0
 offset_bottom = -844.0996
+CHAT_BUBBLE_LIMIT = null
+REVERSED = null
 
 [node name="sewer_room" parent="." unique_id=1476779264 instance=ExtResource("1_vue6v")]
 
-[node name="laptop" parent="sewer_room" index="5" unique_id=756499806]
+[node name="laptop" parent="sewer_room" index="5" unique_id=703317388]
 surface_material_override/1 = SubResource("StandardMaterial3D_83bxq")
 script = ExtResource("3_83bxq")
 target_window_title = "Omni Music — Zen Browser"
 id = "laptop"
 active_scenes = Array[String](["room_laptop"])
 
-[node name="room_tv" parent="sewer_room" index="6" unique_id=537990605]
+[node name="room_tv" parent="sewer_room" index="6" unique_id=794454638]
 surface_material_override/1 = SubResource("StandardMaterial3D_gjhuc")
 script = ExtResource("3_83bxq")
 target_window_title = "Zen Browser"
 id = "room"
 active_scenes = Array[String](["room_standing", "room_sitting"])
 
-[node name="Plane_015" parent="sewer_room" index="27" unique_id=1167519072]
+[node name="Plane_015" parent="sewer_room" index="27" unique_id=133024188]
 sorting_offset = -2.245
 transparency = 0.39
 
-[node name="Plane_017" parent="sewer_room" index="29" unique_id=1770632693]
+[node name="Plane_017" parent="sewer_room" index="29" unique_id=324009317]
 sorting_offset = -2.245
 transparency = 0.39
 
-[node name="Plane_018" parent="sewer_room" index="30" unique_id=1599728344]
+[node name="Plane_018" parent="sewer_room" index="30" unique_id=1902630742]
 sorting_offset = -2.245
 transparency = 0.39
 
-[node name="Plane_019" parent="sewer_room" index="31" unique_id=1030246260]
+[node name="Plane_019" parent="sewer_room" index="31" unique_id=370461480]
 sorting_offset = -2.245
 transparency = 0.39
 
-[node name="Plane_020" parent="sewer_room" index="32" unique_id=1732045684]
+[node name="Plane_020" parent="sewer_room" index="32" unique_id=960851450]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0033872128, 0, 0.0018304586)
 sorting_offset = -1.385
 
-[node name="sewer_tv" parent="sewer_room" index="33" unique_id=677294590]
+[node name="sewer_tv" parent="sewer_room" index="33" unique_id=1788861665]
 surface_material_override/1 = SubResource("StandardMaterial3D_dgo1p")
 script = ExtResource("3_83bxq")
 target_window_title = "VOICE_CHAT_STREAMS_POPOUT"
 id = "sewer"
 active_scenes = Array[String](["sewer_sitting", "sewer_standing", "sewer_topview"])
 
-[node name="Plane_021" parent="sewer_room" index="34" unique_id=1565493862]
+[node name="Plane_021" parent="sewer_room" index="34" unique_id=2140193888]
 sorting_offset = 2.34
 
-[node name="poster" parent="sewer_room" index="48" unique_id=1699774582]
+[node name="poster" parent="sewer_room" index="48" unique_id=1062460248]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.054, 0.049, 0.613)
 
-[node name="poster_001" parent="sewer_room" index="51" unique_id=1608728663]
-transform = Transform3D(0.9602937, 0.2789911, 0, -0.2789911, 0.9602937, 0, 0, 0, 1, -0.69, 0.201, 0)
+[node name="poster_001" parent="sewer_room" index="51" unique_id=1050595063]
+transform = Transform3D(0.9602937, 0.2789911, 0, -0.2789911, 0.9602937, 0, 0, 0, 1, -0.69658434, 0.201, 0)
 
 [node name="SewerPosterChat" type="MeshInstance3D" parent="." unique_id=616915045]
 transform = Transform3D(-0.120926104, 0.1599985, -0.87736946, 0.015458923, 0.8856411, 0.15937625, 0.89170504, 0.006343957, -0.121745035, 1.451, 1.075, -1.793)
@@ -940,83 +942,83 @@ visible = false
 
 [node name="BluBotTransit" parent="BLU" unique_id=55313035 instance=ExtResource("2_4er7u")]
 
-[node name="BluAntenner" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 358416944) index="0" unique_id=605940016]
+[node name="BluAntenner" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 2102216843) index="0" unique_id=1071968496]
 material_overlay = ExtResource("5_p4ga2")
 
-[node name="BluArms" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 358416944) index="1" unique_id=1528423550]
+[node name="BluArms" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 2102216843) index="1" unique_id=13288344]
 material_overlay = ExtResource("5_p4ga2")
 
-[node name="BluBoots" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 358416944) index="2" unique_id=1870678642]
+[node name="BluBoots" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 2102216843) index="2" unique_id=1904347908]
 material_overlay = ExtResource("5_p4ga2")
 
-[node name="BluBotAntennae" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 358416944) index="3" unique_id=579111631]
+[node name="BluBotAntennae" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 2102216843) index="3" unique_id=430008259]
 visible = false
 material_overlay = ExtResource("5_p4ga2")
 
-[node name="BluBotHead" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 358416944) index="4" unique_id=472410165]
+[node name="BluBotHead" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 2102216843) index="4" unique_id=1653021629]
 visible = false
 material_overlay = ExtResource("5_p4ga2")
 
-[node name="BluBotHeadSlash" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 358416944) index="5" unique_id=2142072484]
+[node name="BluBotHeadSlash" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 2102216843) index="5" unique_id=1201314724]
 visible = false
 material_overlay = ExtResource("5_p4ga2")
 
-[node name="BluBotThrusters" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 358416944) index="6" unique_id=851070902]
+[node name="BluBotThrusters" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 2102216843) index="6" unique_id=1292661123]
 visible = false
 material_overlay = ExtResource("5_p4ga2")
 
-[node name="BluFinger_Middle_L" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 358416944) index="7" unique_id=1067628196]
+[node name="BluFinger_Middle_L" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 2102216843) index="7" unique_id=71634537]
 material_overlay = ExtResource("5_p4ga2")
 
-[node name="BluFinger_Middle_R" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 358416944) index="8" unique_id=1955125922]
+[node name="BluFinger_Middle_R" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 2102216843) index="8" unique_id=80943134]
 material_overlay = ExtResource("5_p4ga2")
 
-[node name="BluFinger_Pinkie_L" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 358416944) index="9" unique_id=1232177988]
+[node name="BluFinger_Pinkie_L" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 2102216843) index="9" unique_id=1105391864]
 material_overlay = ExtResource("5_p4ga2")
 
-[node name="BluFinger_Pinkie_R" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 358416944) index="10" unique_id=783573806]
+[node name="BluFinger_Pinkie_R" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 2102216843) index="10" unique_id=1123016269]
 material_overlay = ExtResource("5_p4ga2")
 
-[node name="BluFinger_Thumb_L" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 358416944) index="11" unique_id=1382789173]
+[node name="BluFinger_Thumb_L" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 2102216843) index="11" unique_id=958495492]
 material_overlay = ExtResource("5_p4ga2")
 
-[node name="BluFinger_Thumb_R" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 358416944) index="12" unique_id=593138310]
+[node name="BluFinger_Thumb_R" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 2102216843) index="12" unique_id=1642240026]
 material_overlay = ExtResource("5_p4ga2")
 
-[node name="BluGlasses" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 358416944) index="13" unique_id=1615527766]
+[node name="BluGlasses" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 2102216843) index="13" unique_id=1987269043]
 material_overlay = ExtResource("5_p4ga2")
 
-[node name="BluHat" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 358416944) index="14" unique_id=768998268]
+[node name="BluHat" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 2102216843) index="14" unique_id=441980958]
 material_overlay = ExtResource("5_p4ga2")
 
-[node name="BluHead" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 358416944) index="15" unique_id=999301625]
+[node name="BluHead" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 2102216843) index="15" unique_id=1817734111]
 material_overlay = ExtResource("5_p4ga2")
 
-[node name="BluHeadphones" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 358416944) index="16" unique_id=1620804109]
+[node name="BluHeadphones" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 2102216843) index="16" unique_id=599862639]
 material_overlay = ExtResource("5_p4ga2")
 
-[node name="BluJacket" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 358416944) index="17" unique_id=1075948602]
+[node name="BluJacket" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 2102216843) index="17" unique_id=1552321996]
 material_overlay = ExtResource("5_p4ga2")
 
-[node name="BluJacketStrings" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 358416944) index="18" unique_id=587913904]
+[node name="BluJacketStrings" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 2102216843) index="18" unique_id=466182191]
 material_overlay = ExtResource("5_p4ga2")
 
-[node name="BluLegs" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 358416944) index="19" unique_id=1241969001]
+[node name="BluLegs" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 2102216843) index="19" unique_id=1423117290]
 material_overlay = ExtResource("5_p4ga2")
 
-[node name="BluMiscCord1" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 358416944) index="20" unique_id=1473557342]
+[node name="BluMiscCord1" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 2102216843) index="20" unique_id=1530250889]
 material_overlay = ExtResource("5_p4ga2")
 
-[node name="BluMiscCord2" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 358416944) index="21" unique_id=1390534660]
+[node name="BluMiscCord2" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 2102216843) index="21" unique_id=2146650628]
 material_overlay = ExtResource("5_p4ga2")
 
-[node name="BluNeck" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 358416944) index="22" unique_id=1402927325]
+[node name="BluNeck" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 2102216843) index="22" unique_id=539759400]
 material_overlay = ExtResource("5_p4ga2")
 
-[node name="BluTorso" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 358416944) index="23" unique_id=152579904]
+[node name="BluTorso" parent="BLU/BluBotTransit/BluArmature/Skeleton3D" parent_id_path=PackedInt32Array(55313035, 2102216843) index="23" unique_id=14826676]
 material_overlay = ExtResource("5_p4ga2")
 
-[node name="IK_FOOT_L_TARGET" parent="BLU/BluBotTransit" index="2" unique_id=1023449635]
+[node name="IK_FOOT_L_TARGET" parent="BLU/BluBotTransit" index="2" unique_id=1026364244]
 transform = Transform3D(-0.9958161, 0.09137993, 3.9943435e-09, 0, -4.371139e-08, 1, 0.09137993, 0.9958161, 4.3528505e-08, 0.68574, 0.4569982, 0.3606955)
 
 [node name="Decal" type="Decal" parent="." unique_id=1024879385]
@@ -1087,6 +1089,7 @@ scale = Vector2(0.896, 0.896)
 script = ExtResource("10_ywiu8")
 CHAT_BUBBLE_PREFAB = ExtResource("11_ywiu8")
 CHAT_BUBBLE_LIMIT = 5
+REVERSED = null
 
 [node name="PaperChatBubble" parent="Chat/HoriChatBox" unique_id=1221184729 instance=ExtResource("11_ywiu8")]
 layout_mode = 1
