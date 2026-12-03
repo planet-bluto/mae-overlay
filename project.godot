@@ -17,20 +17,6 @@ config/icon="res://icon.svg"
 
 [autoload]
 
-Socket="*uid://c6qdx5xxpglbh"
-Utils="*uid://daad4skgetvsa"
-ViewportManager="*uid://bn3ggvm5s21kk"
-SceneManager="*uid://dh2ieaj0ysxjn"
-WindowTexture="*uid://ckm1vjxkverfh"
-StaticTexture="*uid://kcmjngq7p6vu"
-PosterChatTexture="*uid://kh4kv841fvy1"
-Visuals="*uid://dgu7r44fwo2sh"
-Chat="*uid://f78frxd0rrkk"
-HTTP="*uid://crdu0owp41mdp"
-StorageController="*uid://dt2nn38m27riu"
-RedeemManager="*uid://bkiyy275wuslf"
-PopupManager="*uid://dd6fgb8k8lui5"
-GlobalSoundManager="*uid://7a1litnca781"
 VmcPlugin="*uid://hqmhlp0p4arm"
 WarudoSocket="*uid://iel4tp10h408"
 

@@ -7,6 +7,146 @@
 [ext_resource type="Script" uid="uid://co0eyxq8kd4i5" path="res://addons/godot_vmc_tracker/vmc_face_animation.gd" id="4_23ew8"]
 [ext_resource type="Material" uid="uid://dha5babulhacl" path="res://materials/mae_overlay_outline.tres" id="5_j37n7"]
 
+[sub_resource type="Resource" id="Resource_4p88n"]
+resource_name = "HAIR"
+script = ExtResource("2_w5ehh")
+comment = "HAIR"
+joint_nodes = PackedStringArray("EAR_02.L", "EAR_03.L", "")
+stiffness_scale = 1.5
+drag_force_scale = 0.4
+hit_radius_scale = 0.02
+gravity_scale = 0.0
+
+[sub_resource type="Resource" id="Resource_rp3iv"]
+resource_name = "HAIR"
+script = ExtResource("2_w5ehh")
+comment = "HAIR"
+joint_nodes = PackedStringArray("EAR_02.R", "EAR_03.R", "")
+stiffness_scale = 1.5
+drag_force_scale = 0.4
+hit_radius_scale = 0.02
+gravity_scale = 0.0
+
+[sub_resource type="Resource" id="Resource_wc3p4"]
+resource_name = "HAIR"
+script = ExtResource("2_w5ehh")
+comment = "HAIR"
+joint_nodes = PackedStringArray("HAIR_A_BASE", "HAIR_AA_01", "HAIR_AA_02", "")
+stiffness_scale = 1.5
+drag_force_scale = 0.4
+hit_radius_scale = 0.02
+gravity_scale = 0.0
+
+[sub_resource type="Resource" id="Resource_1fwt5"]
+resource_name = "HAIR"
+script = ExtResource("2_w5ehh")
+comment = "HAIR"
+joint_nodes = PackedStringArray("HAIR_AB_01", "HAIR_AB_02", "")
+stiffness_scale = 1.5
+drag_force_scale = 0.4
+hit_radius_scale = 0.02
+gravity_scale = 0.0
+
+[sub_resource type="Resource" id="Resource_7exd1"]
+resource_name = "HAIR"
+script = ExtResource("2_w5ehh")
+comment = "HAIR"
+joint_nodes = PackedStringArray("HAIR_B_01", "HAIR_B_02", "HAIR_B_03", "")
+stiffness_scale = 1.5
+drag_force_scale = 0.4
+hit_radius_scale = 0.02
+gravity_scale = 0.0
+
+[sub_resource type="Resource" id="Resource_s1052"]
+resource_name = "HAIR"
+script = ExtResource("2_w5ehh")
+comment = "HAIR"
+joint_nodes = PackedStringArray("HAIR_BACK_A_01.L", "HAIR_BACK_A_02.L", "HAIR_BACK_A_03.L", "HAIR_BACK_A_04.L", "")
+stiffness_scale = 1.5
+drag_force_scale = 0.4
+hit_radius_scale = 0.02
+gravity_scale = 0.0
+
+[sub_resource type="Resource" id="Resource_g1dvg"]
+resource_name = "HAIR"
+script = ExtResource("2_w5ehh")
+comment = "HAIR"
+joint_nodes = PackedStringArray("HAIR_BACK_A_01.R", "HAIR_BACK_A_02.R", "HAIR_BACK_A_03.R", "HAIR_BACK_A_04.R", "")
+stiffness_scale = 1.5
+drag_force_scale = 0.4
+hit_radius_scale = 0.02
+gravity_scale = 0.0
+
+[sub_resource type="Resource" id="Resource_obm21"]
+resource_name = "HAIR"
+script = ExtResource("2_w5ehh")
+comment = "HAIR"
+joint_nodes = PackedStringArray("HAIR_BACK_B_01.L", "HAIR_BACK_B_02.L", "HAIR_BACK_B_03.L", "HAIR_BACK_B_04.L", "")
+stiffness_scale = 1.5
+drag_force_scale = 0.4
+hit_radius_scale = 0.02
+gravity_scale = 0.0
+
+[sub_resource type="Resource" id="Resource_qkixj"]
+resource_name = "HAIR"
+script = ExtResource("2_w5ehh")
+comment = "HAIR"
+joint_nodes = PackedStringArray("HAIR_BACK_B_01.R", "HAIR_BACK_B_02.R", "HAIR_BACK_B_03.R", "HAIR_BACK_B_04.R", "")
+stiffness_scale = 1.5
+drag_force_scale = 0.4
+hit_radius_scale = 0.02
+gravity_scale = 0.0
+
+[sub_resource type="Resource" id="Resource_dgrix"]
+resource_name = "HAIR"
+script = ExtResource("2_w5ehh")
+comment = "HAIR"
+joint_nodes = PackedStringArray("HAIR_C_01", "HAIR_C_02", "")
+stiffness_scale = 1.5
+drag_force_scale = 0.4
+hit_radius_scale = 0.02
+gravity_scale = 0.0
+
+[sub_resource type="Resource" id="Resource_reeef"]
+resource_name = "HAIR"
+script = ExtResource("2_w5ehh")
+comment = "HAIR"
+joint_nodes = PackedStringArray("HAIR_D_01", "HAIR_D_02", "")
+stiffness_scale = 1.5
+drag_force_scale = 0.4
+hit_radius_scale = 0.02
+gravity_scale = 0.0
+
+[sub_resource type="Resource" id="Resource_nly71"]
+resource_name = "HAIR"
+script = ExtResource("2_w5ehh")
+comment = "HAIR"
+joint_nodes = PackedStringArray("HAIR_E_01", "HAIR_E_02", "")
+stiffness_scale = 1.5
+drag_force_scale = 0.4
+hit_radius_scale = 0.02
+gravity_scale = 0.0
+
+[sub_resource type="Resource" id="Resource_xedlt"]
+resource_name = "HAIR"
+script = ExtResource("2_w5ehh")
+comment = "HAIR"
+joint_nodes = PackedStringArray("HAIR_F_01", "HAIR_F_02", "HAIR_F_03", "")
+stiffness_scale = 1.5
+drag_force_scale = 0.4
+hit_radius_scale = 0.02
+gravity_scale = 0.0
+
+[sub_resource type="Resource" id="Resource_af5it"]
+resource_name = "HAIR"
+script = ExtResource("2_w5ehh")
+comment = "HAIR"
+joint_nodes = PackedStringArray("HAIR_SIDE_A_01.L", "HAIR_SIDE_A_02.L", "HAIR_SIDE_A_03.L", "")
+stiffness_scale = 1.5
+drag_force_scale = 0.4
+hit_radius_scale = 0.02
+gravity_scale = 0.0
+
 [sub_resource type="Resource" id="Resource_1m8uo"]
 resource_name = "HAIR"
 script = ExtResource("2_w5ehh")
@@ -162,7 +302,6 @@ resource_name = "EXTRA"
 script = ExtResource("2_w5ehh")
 comment = "EXTRA"
 joint_nodes = PackedStringArray("HAIR_PIN_A", "")
-stiffness_scale = 1.5
 drag_force_scale = 0.4
 hit_radius_scale = 0.02
 gravity_scale = 0.0
@@ -172,7 +311,6 @@ resource_name = "EXTRA"
 script = ExtResource("2_w5ehh")
 comment = "EXTRA"
 joint_nodes = PackedStringArray("HAIR_PIN_B", "")
-stiffness_scale = 1.5
 drag_force_scale = 0.4
 hit_radius_scale = 0.02
 gravity_scale = 0.0
@@ -182,7 +320,6 @@ resource_name = "EXTRA"
 script = ExtResource("2_w5ehh")
 comment = "EXTRA"
 joint_nodes = PackedStringArray("NECKLACE", "")
-stiffness_scale = 1.5
 drag_force_scale = 0.4
 hit_radius_scale = 0.02
 gravity_scale = 0.0
@@ -198,143 +335,6 @@ hit_radius_scale = 0.02
 gravity_scale = 0.0
 
 [sub_resource type="Resource" id="Resource_2kk0u"]
-resource_name = "TAIL & INTESTINE"
-script = ExtResource("2_w5ehh")
-comment = "TAIL & INTESTINE"
-joint_nodes = PackedStringArray("INTESTINE_01", "INTESTINE_02", "INTESTINE_03", "")
-stiffness_scale = 0.5
-drag_force_scale = 0.15
-hit_radius_scale = 0.02
-gravity_scale = 0.0
-
-[sub_resource type="Resource" id="Resource_lbrjn"]
-resource_name = "EXTRA"
-script = ExtResource("2_w5ehh")
-comment = "EXTRA"
-joint_nodes = PackedStringArray("NECKLACE", "")
-stiffness_scale = 1.5
-drag_force_scale = 0.4
-hit_radius_scale = 0.02
-gravity_scale = 0.0
-
-[sub_resource type="Resource" id="Resource_kkc3y"]
-resource_name = "TAIL & INTESTINE"
-script = ExtResource("2_w5ehh")
-comment = "TAIL & INTESTINE"
-joint_nodes = PackedStringArray("TAIL_01", "TAIL_02", "TAIL_03", "TAIL_04", "TAIL_05", "")
-stiffness_scale = 0.5
-drag_force_scale = 0.15
-hit_radius_scale = 0.02
-gravity_scale = 0.0
-
-[sub_resource type="Resource" id="Resource_m1411"]
-resource_name = "TAIL & INTESTINE"
-script = ExtResource("2_w5ehh")
-comment = "TAIL & INTESTINE"
-joint_nodes = PackedStringArray("INTESTINE_01", "INTESTINE_02", "INTESTINE_03", "")
-stiffness_scale = 0.5
-drag_force_scale = 0.15
-hit_radius_scale = 0.02
-gravity_scale = 0.0
-
-[sub_resource type="Resource" id="Resource_244or"]
-resource_name = "HAIR"
-script = ExtResource("2_w5ehh")
-comment = "HAIR"
-joint_nodes = PackedStringArray("HAIR_TIP_A_01", "HAIR_TIP_A_02", "")
-stiffness_scale = 1.5
-drag_force_scale = 0.4
-hit_radius_scale = 0.02
-gravity_scale = 0.0
-
-[sub_resource type="Resource" id="Resource_8vdlm"]
-resource_name = "HAIR"
-script = ExtResource("2_w5ehh")
-comment = "HAIR"
-joint_nodes = PackedStringArray("PONY_BASE", "PONY_A_01", "PONY_A_02", "PONY_A_03", "")
-stiffness_scale = 1.5
-drag_force_scale = 0.4
-hit_radius_scale = 0.02
-gravity_scale = 0.0
-
-[sub_resource type="Resource" id="Resource_bo646"]
-resource_name = "HAIR"
-script = ExtResource("2_w5ehh")
-comment = "HAIR"
-joint_nodes = PackedStringArray("PONY_B_01", "PONY_B_02", "PONY_B_03", "PONY_B_04", "")
-stiffness_scale = 1.5
-drag_force_scale = 0.4
-hit_radius_scale = 0.02
-gravity_scale = 0.0
-
-[sub_resource type="Resource" id="Resource_aryhd"]
-resource_name = "HAIR"
-script = ExtResource("2_w5ehh")
-comment = "HAIR"
-joint_nodes = PackedStringArray("PONY_C_01", "PONY_C_02", "PONY_C_03", "")
-stiffness_scale = 1.5
-drag_force_scale = 0.4
-hit_radius_scale = 0.02
-gravity_scale = 0.0
-
-[sub_resource type="Resource" id="Resource_mupv2"]
-resource_name = "HAIR"
-script = ExtResource("2_w5ehh")
-comment = "HAIR"
-joint_nodes = PackedStringArray("PONY_D_01", "PONY_D_02", "PONY_D_03", "PONY_D_04", "")
-stiffness_scale = 1.5
-drag_force_scale = 0.4
-hit_radius_scale = 0.02
-gravity_scale = 0.0
-
-[sub_resource type="Resource" id="Resource_6mcl5"]
-resource_name = "HAIR"
-script = ExtResource("2_w5ehh")
-comment = "HAIR"
-joint_nodes = PackedStringArray("PONY_E_01", "PONY_E_02", "PONY_E_03", "PONY_E_04", "")
-stiffness_scale = 1.5
-drag_force_scale = 0.4
-hit_radius_scale = 0.02
-gravity_scale = 0.0
-
-[sub_resource type="Resource" id="Resource_grqmc"]
-resource_name = "EXTRA"
-script = ExtResource("2_w5ehh")
-comment = "EXTRA"
-joint_nodes = PackedStringArray("HAIR_PIN_A", "")
-drag_force_scale = 0.4
-hit_radius_scale = 0.02
-gravity_scale = 0.0
-
-[sub_resource type="Resource" id="Resource_822c4"]
-resource_name = "EXTRA"
-script = ExtResource("2_w5ehh")
-comment = "EXTRA"
-joint_nodes = PackedStringArray("HAIR_PIN_B", "")
-drag_force_scale = 0.4
-hit_radius_scale = 0.02
-gravity_scale = 0.0
-
-[sub_resource type="Resource" id="Resource_6u604"]
-resource_name = "EXTRA"
-script = ExtResource("2_w5ehh")
-comment = "EXTRA"
-joint_nodes = PackedStringArray("NECKLACE", "")
-drag_force_scale = 0.4
-hit_radius_scale = 0.02
-gravity_scale = 0.0
-
-[sub_resource type="Resource" id="Resource_8ilne"]
-resource_name = "TAIL & INTESTINE"
-script = ExtResource("2_w5ehh")
-comment = "TAIL & INTESTINE"
-joint_nodes = PackedStringArray("TAIL_01", "TAIL_02", "TAIL_03", "TAIL_04", "TAIL_05", "")
-stiffness_scale = 0.5
-drag_force_scale = 0.15
-hit_radius_scale = 0.02
-gravity_scale = 0.0
-
-[sub_resource type="Resource" id="Resource_gxvr6"]
 resource_name = "TAIL & INTESTINE"
 script = ExtResource("2_w5ehh")
 comment = "TAIL & INTESTINE"
@@ -555,30 +555,30 @@ fov = 32.6
 transform = Transform3D(1, 0, 0, 0, 0.25881907, 0.9659258, 0, -0.9659258, 0.25881907, 1.4243329, 1, 1.7845969)
 
 [node name="ineedfoodandiwantfood_v1" parent="." unique_id=1851052798 instance=ExtResource("1_oholv")]
-spring_bones = Array[ExtResource("2_w5ehh")]([SubResource("Resource_1m8uo"), SubResource("Resource_qo7s5"), SubResource("Resource_2myak"), SubResource("Resource_xenfn"), SubResource("Resource_5qnlh"), SubResource("Resource_xnoap"), SubResource("Resource_ojsde"), SubResource("Resource_y5cbp"), SubResource("Resource_jg6pa"), SubResource("Resource_gvbop"), SubResource("Resource_nys61"), SubResource("Resource_pfq3b"), SubResource("Resource_l0enk"), SubResource("Resource_2hqj1"), SubResource("Resource_fwnnh"), SubResource("Resource_cokw2"), SubResource("Resource_cq7i1"), SubResource("Resource_5n8fp"), SubResource("Resource_w5vbk"), SubResource("Resource_2kk0u"), SubResource("Resource_lbrjn"), SubResource("Resource_kkc3y"), SubResource("Resource_m1411"), SubResource("Resource_244or"), SubResource("Resource_8vdlm"), SubResource("Resource_bo646"), SubResource("Resource_aryhd"), SubResource("Resource_mupv2"), SubResource("Resource_6mcl5"), SubResource("Resource_grqmc"), SubResource("Resource_822c4"), SubResource("Resource_6u604"), SubResource("Resource_8ilne"), SubResource("Resource_gxvr6")])
+spring_bones = Array[ExtResource("2_w5ehh")]([SubResource("Resource_4p88n"), SubResource("Resource_rp3iv"), SubResource("Resource_wc3p4"), SubResource("Resource_1fwt5"), SubResource("Resource_7exd1"), SubResource("Resource_s1052"), SubResource("Resource_g1dvg"), SubResource("Resource_obm21"), SubResource("Resource_qkixj"), SubResource("Resource_dgrix"), SubResource("Resource_reeef"), SubResource("Resource_nly71"), SubResource("Resource_xedlt"), SubResource("Resource_af5it"), SubResource("Resource_1m8uo"), SubResource("Resource_qo7s5"), SubResource("Resource_2myak"), SubResource("Resource_xenfn"), SubResource("Resource_5qnlh"), SubResource("Resource_xnoap"), SubResource("Resource_ojsde"), SubResource("Resource_y5cbp"), SubResource("Resource_jg6pa"), SubResource("Resource_gvbop"), SubResource("Resource_nys61"), SubResource("Resource_pfq3b"), SubResource("Resource_l0enk"), SubResource("Resource_2hqj1"), SubResource("Resource_fwnnh"), SubResource("Resource_cokw2"), SubResource("Resource_cq7i1"), SubResource("Resource_5n8fp"), SubResource("Resource_w5vbk"), SubResource("Resource_2kk0u")])
 
-[node name="BODY" parent="ineedfoodandiwantfood_v1/metarig/GeneralSkeleton" parent_id_path=PackedInt32Array(1851052798, 1438337980) index="1" unique_id=408470339]
+[node name="BODY" parent="ineedfoodandiwantfood_v1/metarig/GeneralSkeleton" parent_id_path=PackedInt32Array(1851052798, 576733753) index="1" unique_id=1122191779]
 material_overlay = ExtResource("5_j37n7")
 
-[node name="HAIR" parent="ineedfoodandiwantfood_v1/metarig/GeneralSkeleton" parent_id_path=PackedInt32Array(1851052798, 1438337980) index="2" unique_id=1447416037]
+[node name="HAIR" parent="ineedfoodandiwantfood_v1/metarig/GeneralSkeleton" parent_id_path=PackedInt32Array(1851052798, 576733753) index="2" unique_id=466776184]
 material_overlay = ExtResource("5_j37n7")
 
-[node name="HANDS" parent="ineedfoodandiwantfood_v1/metarig/GeneralSkeleton" parent_id_path=PackedInt32Array(1851052798, 1438337980) index="3" unique_id=123092922]
+[node name="HANDS" parent="ineedfoodandiwantfood_v1/metarig/GeneralSkeleton" parent_id_path=PackedInt32Array(1851052798, 576733753) index="3" unique_id=1877129808]
 material_overlay = ExtResource("5_j37n7")
 
-[node name="XRBodyModifier3D" type="XRBodyModifier3D" parent="ineedfoodandiwantfood_v1/metarig/GeneralSkeleton" parent_id_path=PackedInt32Array(1851052798, 1438337980) index="4" unique_id=2019629603]
+[node name="JACKET" parent="ineedfoodandiwantfood_v1/metarig/GeneralSkeleton" parent_id_path=PackedInt32Array(1851052798, 576733753) index="4" unique_id=1399508599]
+material_overlay = ExtResource("5_j37n7")
+
+[node name="XRBodyModifier3D" type="XRBodyModifier3D" parent="ineedfoodandiwantfood_v1/metarig/GeneralSkeleton" parent_id_path=PackedInt32Array(1851052798, 576733753) index="5" unique_id=2019629603]
 body_tracker = &"/vmc/body_tracker"
 
-[node name="JACKET" parent="ineedfoodandiwantfood_v1/metarig/GeneralSkeleton" parent_id_path=PackedInt32Array(1851052798, 1438337980) index="5" unique_id=1741290402]
+[node name="mesh_head" parent="ineedfoodandiwantfood_v1/metarig/GeneralSkeleton" parent_id_path=PackedInt32Array(1851052798, 576733753) index="6" unique_id=1610740251]
 material_overlay = ExtResource("5_j37n7")
 
-[node name="mesh_head" parent="ineedfoodandiwantfood_v1/metarig/GeneralSkeleton" parent_id_path=PackedInt32Array(1851052798, 1438337980) index="6" unique_id=571436653]
+[node name="ORGANS" parent="ineedfoodandiwantfood_v1/metarig/GeneralSkeleton" parent_id_path=PackedInt32Array(1851052798, 576733753) index="7" unique_id=712954225]
 material_overlay = ExtResource("5_j37n7")
 
-[node name="ORGANS" parent="ineedfoodandiwantfood_v1/metarig/GeneralSkeleton" parent_id_path=PackedInt32Array(1851052798, 1438337980) index="7" unique_id=1797666146]
-material_overlay = ExtResource("5_j37n7")
-
-[node name="TAIL" parent="ineedfoodandiwantfood_v1/metarig/GeneralSkeleton" parent_id_path=PackedInt32Array(1851052798, 1438337980) index="8" unique_id=1040150584]
+[node name="TAIL" parent="ineedfoodandiwantfood_v1/metarig/GeneralSkeleton" parent_id_path=PackedInt32Array(1851052798, 576733753) index="8" unique_id=822015000]
 material_overlay = ExtResource("5_j37n7")
 
 [node name="VmcFaceAnimation" type="AnimationTree" parent="." unique_id=53925968]

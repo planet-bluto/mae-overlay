@@ -222,7 +222,7 @@ func _process_joints() -> void:
 
 	# Construct the root under the hips pointing forwards
 	var root_y = Vector3.UP
-	var root_z = -hips.basis.x.cross(root_y)
+	var root_z = hips.basis.x.cross(root_y)
 	var root_x = root_y.cross(root_z)
 	var root_o := hips.origin.slide(Vector3.UP)
 	var root := Transform3D(root_x, root_y, root_z, root_o).orthonormalized()
